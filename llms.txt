@@ -1,0 +1,14 @@
+# PrintSheet / 印寸
+
+> iPhone / iPad 照片排版与 PDF 工具。首次试印条件检查单仅中文，不是打印精度认证。
+
+更新：2026-12-12。不提供自动打印、自动校准、补偿计算或证件照合规认证。
+
+- [支持首页](https://shuitian23-bot.github.io/printsheet-support/)：中英文 FAQ。
+- [中文首次试印检查](https://shuitian23-bot.github.io/printsheet-support/mixed-size-prints-zh.html#first-print-check)：整体缩放、留白或局部裁切、纸边裁切、框放不下、两 PDF 不一致；本地复制/下载 .txt，结果保持未解决。
+- [English mixed-size guide](https://shuitian23-bot.github.io/printsheet-support/mixed-size-prints.html)：既有英文指南，不含中文交互检查单的英文版。
+- [隐私政策](https://shuitian23-bot.github.io/printsheet-support/privacy.html)
+- [App Store 查看 PrintSheet](https://apps.apple.com/us/app/printsheet/id6823500415?utm_source=printsheet_support&utm_medium=owned&utm_campaign=first_print_20261212&ct=first_print_20261212&mt=8)
+- [Apple Mac 打印设置](https://support.apple.com/en-ie/guide/mac-help/prtct002/27/mac/27)：Mac 缩放及纸型说明，不代表所有 iOS 界面有 100% 按钮。
+
+App 支持 A4 / US Letter、逐图尺寸和份数、照片 PDF 与独立裁切作业单；操作界面依所装版本。PDF 尺寸不保证纸面结果，作业单示意图不用于校准。网站检查单不上传，不设 Cookie 或浏览器存储。来源参数不等于 Apple 下载归因；无 pt，不声称已启用归因或发生下载/购买。
