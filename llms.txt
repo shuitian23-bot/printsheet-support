@@ -6,6 +6,8 @@
 
 - [Compare 4×6 photo crops on A4 and US Letter](https://shuitian23-bot.github.io/printsheet-support/photo-4x6-fit-fill.html): For a 3:4 portrait in a 4×6 inch frame, Fit leaves about 8.47 mm above and below. Centered Fill clips 50 pixels per side from the 900 × 1200 sample. Compare A4 and US Letter; diagram only.
 - [对比 A4 和 US Letter 上的 4×6 英寸照片裁切](https://shuitian23-bot.github.io/printsheet-support/photo-4x6-fit-fill-zh.html): 3:4 竖图按 4×6 英寸框完整显示时上下各留白约 8.47 mm，居中铺满时原图左右各裁 50 像素。可查看两种纸型的框外空间，仅为示意。
+- [Free tiled poster and 1:1 tote pattern test PDFs](https://shuitian23-bot.github.io/printsheet-support/tile-print-test.html?utm_source=printsheet_llms_en&utm_medium=owned&utm_campaign=tile_proof_en_20261214&from=llms_en): Four A4 or US Letter sheets per sample. Independent samples only. PrintSheet cannot tile prints. No app purchase or preorder.
+- [免费海报与 1:1 布袋纸样分纸试印 PDF](https://shuitian23-bot.github.io/printsheet-support/tile-print-test-zh.html?utm_source=printsheet_llms_zh&utm_medium=owned&utm_campaign=tile_proof_zh_20261214&from=llms_zh)：每份 4 张 A4 或 US Letter。仅为独立样张，印寸在售版不能分纸，无需购买，不接受预订。
 - [支持首页](https://shuitian23-bot.github.io/printsheet-support/)：中英文 FAQ。
 - [中文首次试印检查](https://shuitian23-bot.github.io/printsheet-support/mixed-size-prints-zh.html#first-print-check)：整体缩放、留白或局部裁切、纸边裁切、框放不下、两 PDF 不一致；本地复制/下载 .txt，结果保持未解决。
 - [English mixed-size guide](https://shuitian23-bot.github.io/printsheet-support/mixed-size-prints.html): Mixed-size frames and cut worksheets.
