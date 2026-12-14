@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8×10 英寸照片用 A4 还是 US Letter？边距检查与试印 PDF | 印寸</title><meta name="description" content="8×10 英寸等于 203.2 × 254 毫米。比较 A4 和 US Letter，输入四边不可打印距离，检查居中和省纸网格是否会裁边，下载带 100 mm 标尺的试印 PDF。">
+<link rel="canonical" href="https://shuitian23-bot.github.io/printsheet-support/print-8x10-zh.html">
+<link rel="alternate" hreflang="en" href="https://shuitian23-bot.github.io/printsheet-support/print-8x10.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://shuitian23-bot.github.io/printsheet-support/print-8x10-zh.html">
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="edge-check.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"8×10 英寸照片用 A4 还是 US Letter？边距检查与试印 PDF | 印寸","description":"8×10 英寸等于 203.2 × 254 毫米。比较 A4 和 US Letter，输入四边不可打印距离，检查居中和省纸网格是否会裁边，下载带 100 mm 标尺的试印 PDF。","url":"https://shuitian23-bot.github.io/printsheet-support/print-8x10-zh.html","dateModified":"2026-12-15","inLanguage":"zh-Hans"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"8×10 英寸照片放在 A4 和 US Letter 上，四周各剩多少？","acceptedAnswer":{"@type":"Answer","text":"8×10 英寸是 203.2 × 254 mm。单张竖向居中，A4 左右各余 3.4 mm、上下各余 21.5 mm；US Letter 左右各余 6.35 mm、上下各余 12.7 mm。打印机任一侧不可打印边距超过对应余量，居中框就会被裁。"}},{"@type":"Question","name":"为什么增加纸张边距也放不下？","acceptedAnswer":{"@type":"Answer","text":"单张精确尺寸在自动推荐下居中，增大边距不会平移照片。印寸以整毫米调整纸张边距，这个尺寸在 A4 上最多设 3 mm，US Letter 最多设 6 mm。默认 8 mm 在两种纸上都放不下。省纸网格从左上角等距起排，只能解决部分不对称裁边。"}}]}]</script>
+<script id="positions" type="application/json">{"a4":{"w":21000,"h":29700,"positions":[["automatic",3,340,2150],["compact",0,0,0],["compact",1,100,100],["compact",2,200,200],["compact",3,300,300]]},"letter":{"w":21590,"h":27940,"positions":[["automatic",6,635,1270],["compact",0,0,0],["compact",1,100,100],["compact",2,200,200],["compact",3,300,300],["compact",4,400,400],["compact",5,500,500],["compact",6,600,600]]}}</script>
+<script src="edge-check.js" defer></script></head>
+<body><div class="wrap">
+<header class="masthead"><a class="wordmark" href="./?utm_source=printsheet_home_zh&amp;utm_medium=owned&amp;utm_campaign=edge810_zh_20261215&amp;lang=zh">PrintSheet<span>印寸</span></a>
+<nav class="nav"><a href="print-8x10.html?utm_source=printsheet_lang_en&amp;utm_medium=owned&amp;utm_campaign=edge810_en_20261215">English</a></nav></header>
+<main><div class="intro"><h1>8×10 英寸照片会被裁边吗？</h1><p>单张竖向，203.2 × 254 mm。纸张够大，不代表打印机能印到照片框的四边。</p></div>
+<section id="tool" hidden aria-label="可打印区域检查">
+<figure><div id="paper"><div id="area"></div><div id="box"></div><div><span id="paper-name"></span><strong>8 × 10 in</strong></div></div>
+<figcaption><b id="caption"></b><br>虚线：可打印区<br>实线：照片框</figcaption></figure>
+<div><fieldset class="papers"><legend>实际纸型</legend>
+<label><input type="radio" name="paper" value="a4" checked autocomplete="off">A4</label>
+<label><input type="radio" name="paper" value="letter" autocomplete="off">US Letter</label></fieldset>
+<fieldset id="limits"><legend>打印机四边不可打印距离 (mm)</legend><div><label for="m0">左</label><input id="m0" type="text" maxlength="7" inputmode="decimal" autocomplete="off" aria-describedby="hint" value="5"></div><div><label for="m1">右</label><input id="m1" type="text" maxlength="7" inputmode="decimal" autocomplete="off" aria-describedby="hint" value="5"></div><div><label for="m2">上</label><input id="m2" type="text" maxlength="7" inputmode="decimal" autocomplete="off" aria-describedby="hint" value="5"></div><div><label for="m3">下</label><input id="m3" type="text" maxlength="7" inputmode="decimal" autocomplete="off" aria-describedby="hint" value="5"></div></fieldset>
+<p class="hint" id="hint">每种纸型预填的 5 mm 仅为示例。请分别查询当前纸型及进纸方向的打印机规格，数值在本页计算。</p>
+<button id="example" type="button">恢复本纸型示例</button>
+<div id="result" role="status" aria-atomic="true"><h2 id="headline"></h2><p id="output"></p><p id="clearance"></p></div></div>
+</section>
+<section class="help"><h2>先用普通纸试印居中框</h2>
+<p>以下两份线稿只测试居中框，不随上方设置移动。选相同纸型，按实际大小（100%）打印，关闭适合页面和无边距扩张。先量横线两端刻度中心的距离，应为 100 mm，再检查四边是否完整，并量框宽和高。</p>
+<div class="actions"><a href="frame-8x10-a4.pdf?utm_source=printsheet_test_zh&amp;utm_medium=owned&amp;utm_campaign=edge810_zh_20261215" download>A4 · 居中试印 PDF</a><a href="frame-8x10-letter.pdf?utm_source=printsheet_test_zh&amp;utm_medium=owned&amp;utm_campaign=edge810_zh_20261215" download>US Letter · 居中试印 PDF</a></div>
+<p class="note">支持站独立制作的英文线稿，非照片导出。框位用印寸 1.0.0 的排版引擎核算，未做实体打印验证。贴边时线宽和走纸误差仍可能使线条缺失。</p></section>
+<section class="help"><h2>8×10 英寸照片放在 A4 和 US Letter 上，四周各剩多少？</h2><p>8×10 英寸是 203.2 × 254 mm。单张竖向居中，A4 左右各余 3.4 mm、上下各余 21.5 mm；US Letter 左右各余 6.35 mm、上下各余 12.7 mm。打印机任一侧不可打印边距超过对应余量，居中框就会被裁。</p><h2>为什么增加纸张边距也放不下？</h2><p>单张精确尺寸在自动推荐下居中，增大边距不会平移照片。印寸以整毫米调整纸张边距，这个尺寸在 A4 上最多设 3 mm，US Letter 最多设 6 mm。默认 8 mm 在两种纸上都放不下。省纸网格从左上角等距起排，只能解决部分不对称裁边。</p>
+<p>只有照片内容被裁、照片框完整？请检查铺满模式。完整模式会保留图片，比例不同时框内可能留白。</p>
+<a id="store" href="https://apps.apple.com/us/app/printsheet/id6823500415?utm_source=printsheet_frame810_zh&amp;utm_medium=owned&amp;utm_campaign=edge810_zh_20261215&amp;ct=edge810_zh_20261215&amp;mt=8" referrerpolicy="no-referrer">用自己的照片排版 · 在 App Store 查看印寸</a></section>
+</main><footer><a href="mixed-size-prints-zh.html?utm_source=printsheet_scale_zh&amp;utm_medium=owned&amp;utm_campaign=edge810_zh_20261215#first-print-check">返回首次试印检查</a><a href="privacy.html?lang=zh">隐私</a></footer></div></body></html>
