@@ -4,6 +4,8 @@
 
 更新：2026-12-14。不提供自动打印、自动校准、补偿计算或证件照合规认证。
 
+- [4×6 和 2×3 一页能排几张？](https://shuitian23-bot.github.io/printsheet-support/mixed-size-prints-zh.html?utm_source=printsheet_llms_zh&utm_medium=owned&utm_campaign=mixed_cut_zh_20261214&from=llms_zh#mixed-proof): 印寸在 A4 和 US Letter 上都能把 1 张 4×6 和 4 张 2×3 英寸照片排在一页。用竖向纸张、竖向照片框、8 mm 边距和 3 mm 间距，按本例排版，第 5 张小卡会另起一页。
+- [How many 2×3 prints fit beside a 4×6?](https://shuitian23-bot.github.io/printsheet-support/mixed-size-prints.html?utm_source=printsheet_llms_en&utm_medium=owned&utm_campaign=mixed_cut_en_20261214&from=llms_en#mixed-proof): With PrintSheet, one 4×6 and four 2×3 inch prints share one A4 or US Letter sheet. With portrait paper and frames, 8 mm margins and 3 mm gaps, the fifth small print starts a second sheet in this layout.
 - [Compare 4×6 photo crops on A4 and US Letter](https://shuitian23-bot.github.io/printsheet-support/photo-4x6-fit-fill.html): For a 3:4 portrait in a 4×6 inch frame, Fit leaves about 8.47 mm above and below. Centered Fill clips 50 pixels per side from the 900 × 1200 sample. Compare A4 and US Letter; diagram only.
 - [对比 A4 和 US Letter 上的 4×6 英寸照片裁切](https://shuitian23-bot.github.io/printsheet-support/photo-4x6-fit-fill-zh.html): 3:4 竖图按 4×6 英寸框完整显示时上下各留白约 8.47 mm，居中铺满时原图左右各裁 50 像素。可查看两种纸型的框外空间，仅为示意。
 - [Free tiled poster and 1:1 tote pattern test PDFs](https://shuitian23-bot.github.io/printsheet-support/tile-print-test.html?utm_source=printsheet_llms_en&utm_medium=owned&utm_campaign=tile_proof_en_20261214&from=llms_en): Four A4 or US Letter sheets per sample. Independent samples only. PrintSheet cannot tile prints. No app purchase or preorder.

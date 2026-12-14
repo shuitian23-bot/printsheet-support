@@ -1,0 +1,23 @@
+.mixed-proof{border-top:1px solid var(--line);padding:36px 0 42px;scroll-margin-top:12px;display:grid;gap:25px 48px;grid-template-columns:minmax(245px,0.9fr) minmax(0,1.25fr);letter-spacing:0}
+.mixed-proof *{letter-spacing:0;min-width:0}
+.mixed-proof h2{font-size:28px;line-height:1.32;margin:8px 0 12px;text-wrap:balance}
+.mixed-proof p{margin:0 0 15px;text-wrap:pretty}
+.mixed-proof .proof-note{font-size:14px;line-height:1.65;color:var(--muted)}
+.mixed-proof .proof-kicker{font-size:14px;color:var(--blue);font-weight:700}
+.proof-visual{background:#e1ece9;display:flex;flex-direction:column;justify-content:center;padding:22px;align-self:start;gap:14px;margin:0;align-items:center}
+.proof-visual img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 6px #0c302416)}
+.proof-visual .proof-canvas{width:min(100%,345px);aspect-ratio:1/1.42;display:grid;place-items:center;grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr)}
+.proof-visual figcaption{color:#254743;font-size:14px;line-height:1.5;text-align:center}
+.proof-choices,.proof-files{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0 20px}
+.proof-choices label{flex:1 1 124px;display:grid;gap:5px;font-size:14px;font-weight:600}
+.proof-choices select{width:100%;font:inherit;color:var(--ink);min-height:44px;border:1px solid #8799ab;background:white;padding:7px 9px;border-radius:4px}
+.proof-files a,.proof-shop{display:inline-flex;align-items:center;font-size:16px;line-height:1.45;min-height:46px;padding:10px 15px;border:1px solid var(--blue);border-radius:4px;text-decoration:none;font-weight:600}
+.proof-files a:first-child{background:var(--blue);color:white}
+.proof-files a:hover,.proof-shop:hover{text-decoration:underline}
+.mixed-proof .proof-result{font-weight:600;line-height:1.5;margin:0 0 12px}
+.proof-shop{background:#154c43;color:white;border-color:#154c43}
+.mixed-proof details{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin:14px 0 16px}
+.mixed-proof summary{cursor:pointer;font-weight:600}
+.mixed-proof ol{padding-left:22px;font-size:16px}
+.mixed-proof li+li{margin-top:8px}
+@media(max-width:760px){.mixed-proof{grid-template-columns:minmax(0,1fr);gap:16px;padding:22px 0}.mixed-proof h2{font-size:23px}.proof-visual .proof-canvas{width:190px}.proof-visual{padding:12px;gap:6px}.proof-files a,.proof-shop{flex-grow:1;justify-content:center;text-align:center}.proof-files{gap:8px}.proof-choices{margin:10px 0 14px}.proof-choices label{flex-basis:120px}}
