@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-labelledby="title">
+<title id="title">PrintSheet 3:4 test illustration: coral camera, mountain prints, leaves, ruler and two red edge tabs</title>
+<defs>
+ <pattern id="mat" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M0 50V0H50" stroke="#95d7ca" fill="none" stroke-width="2"/></pattern>
+ <pattern id="ticks" width="50" height="45" patternUnits="userSpaceOnUse"><path d="M1 0v42M11 0v20M21 0v20M31 0v20M41 0v20" stroke="#4b3728" stroke-width="3"/></pattern>
+ <g id="leaf"><path d="M0 0Q-90-96 0-194Q88-89 0 0" fill="#205849"/><path d="M0 0Q88-89 0-194" fill="#559645"/><path d="M0-14V-171" stroke="#bad67a" stroke-width="5"/></g>
+ <g id="tab"><rect width="40" height="120" fill="#cf1e35" stroke="white" stroke-width="4"/><path d="M10 28h20M10 92h20" stroke="white" stroke-width="6"/></g>
+</defs>
+<path fill="#b4dfd4" d="M0 0h900v1200H0z"/>
+<path fill="url(#mat)" d="M0 0h900v1200H0z"/>
+<path d="M0 0h900v180L0 340z" fill="#e8f4df" opacity=".5"/>
+<g transform="translate(88 105) rotate(-13)">
+ <rect x="18" y="22" width="340" height="340" fill="#347971" opacity=".35"/>
+ <rect width="340" height="340" fill="#fffdf4"/>
+ <path fill="#f2ba78" d="M22 22h296v256H22z"/>
+ <circle cx="229" cy="100" r="45" fill="#fff5cd"/>
+ <path d="M22 190l108-88 68 60 40-26 80 79v63H22" fill="#697e9b"/>
+ <path d="M85 139l45-37 43 38-26-7-13 11-16-14z" fill="white"/>
+ <path d="M22 222l78-36 91 30 127-39v101H22z" fill="#234e5b"/>
+ <path d="M29 247h287M67 262h185" stroke="#78a6ad" stroke-width="6"/>
+</g>
+<g transform="translate(750 130)">
+ <circle cx="24" cy="35" r="143" fill="#397972" opacity=".45"/>
+ <circle r="142" fill="#fbf1dc"/><circle r="118" fill="#583726"/>
+ <use href="#leaf" transform="rotate(22)"/><use href="#leaf" transform="rotate(92)"/>
+ <use href="#leaf" transform="rotate(164)"/><use href="#leaf" transform="rotate(225)"/>
+ <use href="#leaf" transform="rotate(287)"/><use href="#leaf" transform="rotate(330) scale(.7)"/>
+</g>
+<path d="M300 476C-42 205 17 988 352 984S940 726 730 441" fill="none" stroke="#192f40" stroke-width="42"/>
+<path d="M300 476C-42 205 17 988 352 984S940 726 730 441" fill="none" stroke="#edc479" stroke-width="5" stroke-dasharray="14 10"/>
+<g transform="rotate(8 450 610)">
+ <rect x="171" y="464" width="620" height="375" rx="52" fill="#21534e" opacity=".45"/>
+ <rect x="193" y="378" width="95" height="64" rx="15" fill="#253642"/>
+ <path d="M326 421l43-84h164l43 84z" fill="#344757"/>
+ <path d="M385 356h133v39H385z" fill="#f7e0ac"/>
+ <rect x="141" y="410" width="620" height="377" rx="44" fill="#263747"/>
+ <rect x="141" y="403" width="620" height="350" rx="44" fill="#ed604a"/>
+ <path d="M141 500h620v65H141z" fill="#ffca59"/>
+ <path d="M166 447h135" stroke="#ffafa0" stroke-width="13" stroke-linecap="round"/>
+ <rect x="617" y="422" width="106" height="63" rx="14" fill="#333849"/>
+ <path d="M635 438h71v30H635z" fill="#f9f1cf"/>
+ <circle cx="234" cy="621" r="30" fill="#932d25"/><circle cx="234" cy="613" r="25" fill="#fff1cf"/>
+ <circle cx="465" cy="601" r="174" fill="#9b352d" opacity=".6"/>
+ <circle cx="452" cy="581" r="170" fill="#182d3b" stroke="#f8e9c3" stroke-width="12"/>
+ <circle cx="452" cy="581" r="148" fill="none" stroke="#9babb5" stroke-width="9" stroke-dasharray="4 9"/>
+ <circle cx="452" cy="581" r="118" fill="#0d2639" stroke="#536c7a" stroke-width="14"/>
+ <circle cx="452" cy="581" r="89" fill="#206872"/><circle cx="452" cy="581" r="59" fill="#101f33"/>
+ <circle cx="415" cy="538" r="29" fill="#bbece4"/><circle cx="493" cy="624" r="13" fill="#78bac9"/>
+</g>
+<g transform="translate(25 989) rotate(-8)">
+ <rect x="12" y="18" width="850" height="147" rx="10" fill="#316b65" opacity=".35"/>
+ <rect width="850" height="147" rx="10" fill="#ffd36f"/>
+ <path fill="url(#ticks)" d="M0 0h850v45H0z"/>
+ <circle cx="56" cy="89" r="21" fill="#447f79"/>
+ <text x="115" y="110" font-family="sans-serif" font-weight="700" font-size="48" fill="#382b28">PrintSheet  /  3 : 4</text>
+</g>
+<use href="#tab" x="5" y="540"/><use href="#tab" x="855" y="540"/>
+<g font-family="sans-serif" font-size="31" font-weight="700" fill="white" text-anchor="middle"><text x="25" y="611">L</text><text x="875" y="611">R</text></g>
+</svg>
