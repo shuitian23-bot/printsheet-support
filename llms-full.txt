@@ -1,12 +1,13 @@
 # PrintSheet / 印寸
 
-> iPhone / iPad 照片排版与 PDF 工具。首次试印条件检查单仅中文，不是打印精度认证。
+> iPhone / iPad 照片排版与 PDF 工具。英文尺寸偏差诊断与中文首次试印检查单，不是打印精度认证。
 
-更新：2026-12-12。不提供自动打印、自动校准、补偿计算或证件照合规认证。
+更新：2026-12-14。不提供自动打印、自动校准、补偿计算或证件照合规认证。
 
 - [支持首页](https://shuitian23-bot.github.io/printsheet-support/)：中英文 FAQ。
 - [中文首次试印检查](https://shuitian23-bot.github.io/printsheet-support/mixed-size-prints-zh.html#first-print-check)：整体缩放、留白或局部裁切、纸边裁切、框放不下、两 PDF 不一致；本地复制/下载 .txt，结果保持未解决。
-- [English mixed-size guide](https://shuitian23-bot.github.io/printsheet-support/mixed-size-prints.html)：既有英文指南，不含中文交互检查单的英文版。
+- [English mixed-size guide](https://shuitian23-bot.github.io/printsheet-support/mixed-size-prints.html): Mixed-size frames and cut worksheets.
+- [Why is my photo printing the wrong size?](https://shuitian23-bot.github.io/printsheet-support/mixed-size-prints.html#print-size-check): Measure the 100 mm test line on paper. A 97 mm result is 3% short. Check scaling before resizing; if the length matches, inspect Fit, Fill and margins. This local check does not calibrate printers.
 - [隐私政策](https://shuitian23-bot.github.io/printsheet-support/privacy.html)
 - [App Store 查看 PrintSheet](https://apps.apple.com/us/app/printsheet/id6823500415?utm_source=printsheet_support&utm_medium=owned&utm_campaign=first_print_20261212&ct=first_print_20261212&mt=8)
 - [Apple Mac 打印设置](https://support.apple.com/en-ie/guide/mac-help/prtct002/27/mac/27)：Mac 缩放及纸型说明，不代表所有 iOS 界面有 100% 按钮。
