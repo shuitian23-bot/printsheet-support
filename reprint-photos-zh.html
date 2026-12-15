@@ -1,16 +1,51 @@
 <!doctype html>
 <html lang="zh-Hans"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>A4 照片换成 Letter 怎么重印？分页对照和裁切作业单 | 印寸</title><meta name="description" content="换纸后照片少了？对照 90 × 135 mm 照片框在 A4 与 US Letter 上的分页，查看 90 × 130 mm 的单页方案。下载照片 PDF 和配套裁切作业单，区分已存项目与设置模板。">
+<title>A4 或 Letter 一页能印几张照片？尺寸、方向与重印 | 印寸</title><meta name="description" content="输入裁后宽高、可打印区和间距，比较同方向与全转 90° 的行列、张数及居中余边。对照 A4 与 US Letter 重印样张，下载照片 PDF 和裁切作业单。">
 <link rel="canonical" href="https://shuitian23-bot.github.io/printsheet-support/reprint-photos-zh.html">
 <link rel="alternate" hreflang="en" href="https://shuitian23-bot.github.io/printsheet-support/reprint-photos.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://shuitian23-bot.github.io/printsheet-support/reprint-photos-zh.html">
 <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="reprint.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"A4 换成 Letter，第二排照片去哪了？","name":"A4 照片换成 Letter 怎么重印？分页对照和裁切作业单 | 印寸","url":"https://shuitian23-bot.github.io/printsheet-support/reprint-photos-zh.html","dateModified":"2026-12-15","description":"换纸后照片少了？对照 90 × 135 mm 照片框在 A4 与 US Letter 上的分页，查看 90 × 130 mm 的单页方案。下载照片 PDF 和配套裁切作业单，区分已存项目与设置模板。","inLanguage":"zh-Hans","image":"https://shuitian23-bot.github.io/printsheet-support/reprint-letter-2.png"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么换纸后同样四份照片要分两页？","acceptedAnswer":{"@type":"Answer","text":"竖向排两行 135 mm 高的照片框，中间留 3 mm，共需 273 mm。上下边距各 8 mm 时，A4 可用高度为 281 mm，US Letter 只有 263.4 mm。精确尺寸模式会换页，不会把照片框缩小。"}},{"@type":"Question","name":"只有设置模板，能找回上次的照片吗？","acceptedAnswer":{"@type":"Answer","text":"不能。设置模板只保留全局参数。要重印同一组照片，请在「打印项目」中打开之前保存的项目。项目保留照片工作副本、裁切和份数。只有模板时，需重新添加照片并核对每张图的调整。"}}]}]</script></head>
+<link rel="alternate" hreflang="x-default" href="https://shuitian23-bot.github.io/printsheet-support/reprint-photos.html">
+<script src="trim-grid.js" defer></script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"一张纸能排几张同尺寸照片？","name":"A4 或 Letter 一页能印几张照片？尺寸、方向与重印 | 印寸","url":"https://shuitian23-bot.github.io/printsheet-support/reprint-photos-zh.html","dateModified":"2026-12-16","description":"输入裁后宽高、可打印区和间距，比较同方向与全转 90° 的行列、张数及居中余边。对照 A4 与 US Letter 重印样张，下载照片 PDF 和裁切作业单。","inLanguage":"zh-Hans","image":"https://shuitian23-bot.github.io/printsheet-support/reprint-letter-2.png"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"50 × 80 mm 小卡在 A4 上能排几张？","acceptedAnswer":{"@type":"Answer","text":"竖向 A4 四边各留 8 mm，可用区为 194 × 281 mm。间距 3 mm 时，原方向 3 列 3 行共 9 张；全部转 90° 后 2 列 5 行共 10 张，居中后可用区内左右各余 15.5 mm，上下各余 9.5 mm。"}},{"@type":"Question","name":"为什么换纸后同样四份照片要分两页？","acceptedAnswer":{"@type":"Answer","text":"竖向排两行 135 mm 高的照片框，中间留 3 mm，共需 273 mm。上下边距各 8 mm 时，A4 可用高度为 281 mm，US Letter 只有 263.4 mm。精确尺寸模式会换页，不会把照片框缩小。"}},{"@type":"Question","name":"只有设置模板，能找回上次的照片吗？","acceptedAnswer":{"@type":"Answer","text":"不能。设置模板只保留全局参数。要重印同一组照片，请在「打印项目」中打开之前保存的项目。项目保留照片工作副本、裁切和份数。只有模板时，需重新添加照片并核对每张图的调整。"}}]}]</script></head>
 <body><div class="wrap"><header class="masthead">
 <a class="wordmark" href="./?utm_source=printsheet_return_zh&amp;utm_medium=owned&amp;utm_campaign=reprint_zh_20261215&amp;lang=zh">PrintSheet<span>印寸</span></a>
 <nav class="nav"><a href="reprint-photos.html?utm_source=printsheet_lang_en&amp;utm_medium=owned&amp;utm_campaign=reprint_en_20261215">English</a></nav></header>
-<main><h1>A4 换成 Letter，第二排照片去哪了？</h1><p class="intro">第二排在第 2 页。两张图各印两份，照片框保持 90 × 135 mm，A4 用一张纸，US Letter 要两张。</p>
+<main><h1>一张纸能排几张同尺寸照片？</h1>
+<p class="intro">要装进相框或裁成小卡，用成品外沿尺寸计算。先扣掉打印机不能印的边和额外留边，填写剩下的矩形。</p>
+<p class="grid-jump"><a href="#trim-grid">算一页能排几张</a><a href="#reprint-examples">A4 和 Letter 重印样张</a></p>
+<section id="trim-grid" aria-labelledby="grid-title">
+<div class="grid-top"><h2 id="grid-title">同尺寸排版 · 毫米</h2><a href="reprint-photos.html?utm_source=printsheet_grid_lang_en&amp;utm_medium=owned&amp;utm_campaign=trim_grid_en_261216#trim-grid">English</a></div>
+<p id="grid-limits">成品每边 5 至 350，可用区每边 0.1 至 350，间距 0 至 350。最多一位小数，间距只算在相邻成品之间。</p>
+<div id="grid-tool" hidden>
+<div class="grid-form">
+<label for="grid-width">裁后宽<input type="text" id="grid-width" inputmode="decimal" autocomplete="off" value="50" aria-describedby="grid-limits grid-error"></label>
+<label for="grid-height">裁后高<input type="text" id="grid-height" inputmode="decimal" autocomplete="off" value="80" aria-describedby="grid-limits grid-error"></label>
+<label for="grid-usable-w">可用区宽<input type="text" id="grid-usable-w" inputmode="decimal" autocomplete="off" value="194" aria-describedby="grid-limits grid-error"></label>
+<label for="grid-usable-h">可用区高<input type="text" id="grid-usable-h" inputmode="decimal" autocomplete="off" value="281" aria-describedby="grid-limits grid-error"></label>
+<label for="grid-gap">间距<input type="text" id="grid-gap" inputmode="decimal" autocomplete="off" value="3" aria-describedby="grid-limits grid-error"></label>
+<div class="grid-presets"><p>仅替换可用区：竖纸四边各留 8 mm 的示例，实际以设备为准。</p>
+<button type="button" data-area="194 281">A4</button> <button type="button" data-area="199.9 263.4">US Letter</button></div>
+</div>
+<div class="grid-report">
+<div role="status" aria-atomic="true">
+<p id="grid-error" hidden></p>
+<div id="grid-output">
+<h3 id="grid-headline"></h3>
+<p class="grid-option" id="grid-normal">原方向<strong></strong><span></span></p>
+<p class="grid-option" id="grid-turned">全转 90°<strong></strong><span></span></p>
+</div></div>
+<p class="grid-note" id="grid-app">这是网页估算，不会把输入传给印寸。App 混合尺寸模式每张照片 1 至 12 份，不自动转框。要转向请手动对调宽高，重新检查裁切、间距和 PDF 页数，按实际大小试印。</p>
+<a id="grid-store" data-store-cta aria-describedby="grid-app" hidden href="https://apps.apple.com/us/app/printsheet/id6823500415?utm_source=printsheet_grid_result_zh&amp;utm_medium=owned&amp;utm_campaign=trim_grid_zh_261216&amp;ct=trim_grid_zh_261216&amp;mt=8" referrerpolicy="no-referrer">用自己的照片做 PDF · 美区 App Store 查看印寸</a>
+</div>
+</div>
+<noscript><p>计算需要 JavaScript。下方示例和 PDF 可直接查看。</p></noscript>
+<p class="grid-note">余边从可用区边缘量起，整组居中，不含已扣的纸边。只比较两种整齐排法，不混转、不缩放、不计出血或刀损，不保证最多。</p>
+
+<details><summary>50 × 80 mm 小卡在 A4 上能排几张？</summary><p>竖向 A4 四边各留 8 mm，可用区为 194 × 281 mm。间距 3 mm 时，原方向 3 列 3 行共 9 张；全部转 90° 后 2 列 5 行共 10 张，居中后可用区内左右各余 15.5 mm，上下各余 9.5 mm。</p></details>
+</section>
+<h2 id="reprint-examples">A4 换成 Letter，第二排照片去哪了？</h2><p class="intro">第二排在第 2 页。两张图各印两份，照片框保持 90 × 135 mm，A4 用一张纸，US Letter 要两张。</p>
 <p><strong><a href="crop-ppi-zh.html?utm_source=printsheet_projects_zh&amp;utm_medium=owned&amp;utm_campaign=crop_ppi_zh_20261215">放大裁切后为什么会糊？对比 1.25× 和 2× 的 PPI 与 A4 样张</a></strong></p>
 <fieldset><legend>纸型与照片框尺寸</legend>
 <input type="radio" id="a4" name="layout" aria-controls="view-a4"><label for="a4">A4<span>90 × 135 mm</span></label><input type="radio" id="letter" name="layout" aria-controls="view-letter" checked><label for="letter">US Letter<span>90 × 135 mm</span></label><input type="radio" id="short" name="layout" aria-controls="view-short"><label for="short">US Letter<span>90 × 130 mm</span></label>

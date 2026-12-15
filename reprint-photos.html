@@ -1,16 +1,51 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Reprint A4 photos on US Letter without resizing | PrintSheet</title><meta name="description" content="Find the missing second row when reprinting A4 photos on US Letter. Compare 90 × 135 mm and 90 × 130 mm frames, download matching PDFs and reopen a saved project.">
+<title>How many photos fit on A4 or US Letter? Grid calculator | PrintSheet</title><meta name="description" content="Enter trim size, printable area and gap to compare two uniform grids, print counts and centered margins. Compare A4 and US Letter reprints and cut worksheets.">
 <link rel="canonical" href="https://shuitian23-bot.github.io/printsheet-support/reprint-photos.html">
 <link rel="alternate" hreflang="en" href="https://shuitian23-bot.github.io/printsheet-support/reprint-photos.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://shuitian23-bot.github.io/printsheet-support/reprint-photos-zh.html">
 <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="reprint.css">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Where did the second row go on US Letter?","name":"Reprint A4 photos on US Letter without resizing | PrintSheet","url":"https://shuitian23-bot.github.io/printsheet-support/reprint-photos.html","dateModified":"2026-12-15","description":"Find the missing second row when reprinting A4 photos on US Letter. Compare 90 × 135 mm and 90 × 130 mm frames, download matching PDFs and reopen a saved project.","inLanguage":"en","image":"https://shuitian23-bot.github.io/printsheet-support/reprint-letter-2.png"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why do the same four prints need two sheets?","acceptedAnswer":{"@type":"Answer","text":"Two rows of 135 mm frames with a 3 mm gap need 273 mm. With 8 mm margins at the top and bottom, portrait A4 has 281 mm available and US Letter has 263.4 mm. Exact size moves the second row to a new page instead of shrinking the frames."}},{"@type":"Question","name":"Can a settings template bring back my photos?","acceptedAnswer":{"@type":"Answer","text":"No. A settings template keeps global settings only. To reprint the same photos, open a saved project in Print projects. It retains working copies, crops and copy counts. With only a template, add the photos again and check each adjustment."}}]}]</script></head>
+<link rel="alternate" hreflang="x-default" href="https://shuitian23-bot.github.io/printsheet-support/reprint-photos.html">
+<script src="trim-grid.js" defer></script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"How many photos fit on one sheet?","name":"How many photos fit on A4 or US Letter? Grid calculator | PrintSheet","url":"https://shuitian23-bot.github.io/printsheet-support/reprint-photos.html","dateModified":"2026-12-16","description":"Enter trim size, printable area and gap to compare two uniform grids, print counts and centered margins. Compare A4 and US Letter reprints and cut worksheets.","inLanguage":"en","image":"https://shuitian23-bot.github.io/printsheet-support/reprint-letter-2.png"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many 50 × 80 mm cards fit on A4?","acceptedAnswer":{"@type":"Answer","text":"On portrait A4 with 8 mm reserved on each side, the usable area is 194 × 281 mm. With 3 mm gaps, 3 columns of 3 give 9 cards. Rotate all by 90° for 2 columns of 5, or 10 cards. Centering leaves 15.5 mm left and right and 9.5 mm top and bottom inside that area."}},{"@type":"Question","name":"Why do the same four prints need two sheets?","acceptedAnswer":{"@type":"Answer","text":"Two rows of 135 mm frames with a 3 mm gap need 273 mm. With 8 mm margins at the top and bottom, portrait A4 has 281 mm available and US Letter has 263.4 mm. Exact size moves the second row to a new page instead of shrinking the frames."}},{"@type":"Question","name":"Can a settings template bring back my photos?","acceptedAnswer":{"@type":"Answer","text":"No. A settings template keeps global settings only. To reprint the same photos, open a saved project in Print projects. It retains working copies, crops and copy counts. With only a template, add the photos again and check each adjustment."}}]}]</script></head>
 <body><div class="wrap"><header class="masthead">
 <a class="wordmark" href="./?utm_source=printsheet_return_en&amp;utm_medium=owned&amp;utm_campaign=reprint_en_20261215&amp;lang=en">PrintSheet<span>印寸</span></a>
 <nav class="nav"><a href="reprint-photos-zh.html?utm_source=printsheet_lang_zh&amp;utm_medium=owned&amp;utm_campaign=reprint_zh_20261215">简体中文</a></nav></header>
-<main><h1>Where did the second row go on US Letter?</h1><p class="intro">It moved to page 2. With two copies of each image in 90 × 135 mm frames, four prints fit on one A4 sheet but need two US Letter sheets.</p>
+<main><h1>How many photos fit on one sheet?</h1>
+<p class="intro">For frames or cards, use the finished outside dimensions. Subtract printer limits and any extra reserved space first. Enter the remaining rectangle.</p>
+<p class="grid-jump"><a href="#trim-grid">Calculate prints per sheet</a><a href="#reprint-examples">A4 and Letter reprint PDFs</a></p>
+<section id="trim-grid" aria-labelledby="grid-title">
+<div class="grid-top"><h2 id="grid-title">Same-size prints · mm</h2><a href="reprint-photos-zh.html?utm_source=printsheet_grid_lang_zh&amp;utm_medium=owned&amp;utm_campaign=trim_grid_zh_261216#trim-grid">简体中文</a></div>
+<p id="grid-limits">Trim sides 5 to 350, usable sides 0.1 to 350, gap 0 to 350. Use up to one decimal place. Gaps go between prints only.</p>
+<div id="grid-tool" hidden>
+<div class="grid-form">
+<label for="grid-width">Trim width<input type="text" id="grid-width" inputmode="decimal" autocomplete="off" value="50" aria-describedby="grid-limits grid-error"></label>
+<label for="grid-height">Trim height<input type="text" id="grid-height" inputmode="decimal" autocomplete="off" value="80" aria-describedby="grid-limits grid-error"></label>
+<label for="grid-usable-w">Usable width<input type="text" id="grid-usable-w" inputmode="decimal" autocomplete="off" value="194" aria-describedby="grid-limits grid-error"></label>
+<label for="grid-usable-h">Usable height<input type="text" id="grid-usable-h" inputmode="decimal" autocomplete="off" value="281" aria-describedby="grid-limits grid-error"></label>
+<label for="grid-gap">Gap<input type="text" id="grid-gap" inputmode="decimal" autocomplete="off" value="3" aria-describedby="grid-limits grid-error"></label>
+<div class="grid-presets"><p>Set area only: portrait examples with 8 mm reserved per side. Check your printer.</p>
+<button type="button" data-area="194 281">A4</button> <button type="button" data-area="199.9 263.4">US Letter</button></div>
+</div>
+<div class="grid-report">
+<div role="status" aria-atomic="true">
+<p id="grid-error" hidden></p>
+<div id="grid-output">
+<h3 id="grid-headline"></h3>
+<p class="grid-option" id="grid-normal">As entered<strong></strong><span></span></p>
+<p class="grid-option" id="grid-turned">All rotated 90°<strong></strong><span></span></p>
+</div></div>
+<p class="grid-note" id="grid-app">This web estimate does not transfer to PrintSheet. Mixed size allows 1 to 12 copies per photo and does not rotate frames automatically. Swap width and height manually, check the crop, gaps and PDF pages, then test at actual size.</p>
+<a id="grid-store" data-store-cta aria-describedby="grid-app" hidden href="https://apps.apple.com/us/app/printsheet/id6823500415?utm_source=printsheet_grid_result_en&amp;utm_medium=owned&amp;utm_campaign=trim_grid_en_261216&amp;ct=trim_grid_en_261216&amp;mt=8" referrerpolicy="no-referrer">Make a photo PDF · View PrintSheet on the US App Store</a>
+</div>
+</div>
+<noscript><p>The calculator requires JavaScript. The example and PDFs below are still available.</p></noscript>
+<p class="grid-note">Margins start at the usable edges with the grid centered. Only two uniform grids are compared. No mixed rotations, scaling, bleed or cutting loss. This is not a packing maximum.</p>
+
+<details><summary>How many 50 × 80 mm cards fit on A4?</summary><p>On portrait A4 with 8 mm reserved on each side, the usable area is 194 × 281 mm. With 3 mm gaps, 3 columns of 3 give 9 cards. Rotate all by 90° for 2 columns of 5, or 10 cards. Centering leaves 15.5 mm left and right and 9.5 mm top and bottom inside that area.</p></details>
+</section>
+<h2 id="reprint-examples">Where did the second row go on US Letter?</h2><p class="intro">It moved to page 2. With two copies of each image in 90 × 135 mm frames, four prints fit on one A4 sheet but need two US Letter sheets.</p>
 <p><strong><a href="crop-ppi.html?utm_source=printsheet_projects_en&amp;utm_medium=owned&amp;utm_campaign=crop_ppi_en_20261215">Why can a crop look soft? Compare PPI and A4 samples at 1.25× and 2×</a></strong></p>
 <fieldset><legend>Paper and frame size</legend>
 <input type="radio" id="a4" name="layout" aria-controls="view-a4"><label for="a4">A4<span>90 × 135 mm</span></label><input type="radio" id="letter" name="layout" aria-controls="view-letter" checked><label for="letter">US Letter<span>90 × 135 mm</span></label><input type="radio" id="short" name="layout" aria-controls="view-short"><label for="short">US Letter<span>90 × 130 mm</span></label>

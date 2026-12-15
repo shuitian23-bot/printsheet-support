@@ -44,3 +44,41 @@ figcaption {font-size:14px;text-align:center;margin-top:9px}
  .film {padding:15px 4% 8px}
  .case {gap:14px}
 }
+.grid-jump, .grid-top {display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 24px}
+.grid-top {justify-content:space-between}
+#trim-grid {border-block:1px solid var(--line);margin:24px 0 34px;padding:24px 0;scroll-margin-top:12px;line-height:1.5}
+#trim-grid p {max-width:none}
+#trim-grid h2 {margin:0}
+#grid-limits, .grid-note, .grid-presets p {color:var(--muted);font-size:15px;margin:8px 0}
+#grid-tool {display:grid;grid-template-columns:1fr 1.14fr;gap:32px;margin:20px 0;align-items:start}
+.grid-form {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid-form label {padding:0;background:none;border:none;font-size:16px;font-weight:600;text-align:left;cursor:text}
+.grid-form input {position:static;display:block;clip-path:none;width:100%;height:46px;margin-top:5px;min-width:0;border:1px solid #72828b;border-radius:4px;background:white;font:inherit;font-size:18px;color:var(--ink);padding:8px 10px}
+.grid-form input:focus-visible {outline:3px solid var(--blue);outline-offset:2px}
+.grid-form input[aria-invalid] {border:2px solid #a32c1b}
+.grid-presets {grid-column:1/-1}
+.grid-presets p {margin:0 0 8px}
+.grid-presets button {border:1px solid #487268;background:white;color:#145e50;font-size:16px;font-weight:600;padding:8px 18px;min-height:44px;border-radius:4px}
+.grid-presets button:hover {background:#e5efe8}
+.grid-report {padding:20px;background:#e5edea;min-width:0;font-size:16px;font-variant-numeric:tabular-nums}
+#grid-headline {font-size:22px;line-height:1.35;margin:0 0 16px}
+.grid-option {padding-left:12px;border-left:3px solid #a5b7b2}
+.grid-option strong {display:block;font-size:18px}
+.grid-option.preferred {border-color:#145e50}
+.preferred strong {color:#105445}
+#grid-error {color:#8b2416;font-weight:bold;margin:0}
+#grid-store {display:inline-block;font-weight:600;background:#145e50;color:white;padding:11px 15px;border-radius:4px;text-decoration:none}
+#grid-store:hover, #grid-store:focus-visible {text-decoration:underline}
+#trim-grid summary {cursor:pointer;color:var(--blue);font-weight:600;padding:12px 0}
+@media(max-width:820px) {
+ #grid-tool {grid-template-columns:minmax(0,1fr);gap:18px;margin:14px 0}
+ .grid-form {gap:10px 14px}
+ .grid-report {padding:16px}
+ #trim-grid {padding:18px 0}
+}
+@media(max-width:480px) {
+ .grid-top {gap:8px}
+ .grid-form label, .grid-report {font-size:15px}
+ .grid-option strong {font-size:16px}
+ #grid-headline {font-size:20px}
+}
