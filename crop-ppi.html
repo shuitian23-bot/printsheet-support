@@ -1,12 +1,15 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer"><meta http-equiv="x-dns-prefetch-control" content="off">
-<title>Why can a tighter crop look soft in print? | PrintSheet</title><meta name="description" content="The same 1200 × 1600 px image fills both 90 × 120 mm frames. At 2× the subject looks bigger, but fewer pixels remain inside the frame.">
+<title>Photo Print Calculator: Pixels for 4×6, 5×7 and 8×10 | PrintSheet</title><meta name="description" content="Check effective PPI after cropping, minimum pixels at 200 or 300 PPI and how far you can zoom for a print. Compare two A4 sample PDFs. No photo upload.">
 <link rel="canonical" href="https://shuitian23-bot.github.io/printsheet-support/crop-ppi.html"><link rel="alternate" hreflang="zh-Hans" href="https://shuitian23-bot.github.io/printsheet-support/crop-ppi-zh.html">
 <link rel="alternate" hreflang="en" href="https://shuitian23-bot.github.io/printsheet-support/crop-ppi.html"><link rel="stylesheet" href="crop-ppi.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Why can a tighter crop look soft in print?", "url": "https://shuitian23-bot.github.io/printsheet-support/crop-ppi.html", "description": "The same 1200 × 1600 px image fills both 90 × 120 mm frames. At 2× the subject looks bigger, but fewer pixels remain inside the frame.", "inLanguage": "en", "image": ["https://shuitian23-bot.github.io/printsheet-support/crop-ppi-wide.png", "https://shuitian23-bot.github.io/printsheet-support/crop-ppi-tight.png"], "dateModified": "2026-12-15", "isPartOf": {"@type": "WebSite", "url": "https://shuitian23-bot.github.io/printsheet-support/"}, "relatedLink": ["https://shuitian23-bot.github.io/printsheet-support/photo-4x6-fit-fill.html", "https://shuitian23-bot.github.io/printsheet-support/reprint-photos.html"]}</script></head>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Photo Print Calculator: Pixels for 4×6, 5×7 and 8×10","url":"https://shuitian23-bot.github.io/printsheet-support/crop-ppi.html","description":"Check effective PPI after cropping, minimum pixels at 200 or 300 PPI and how far you can zoom for a print. Compare two A4 sample PDFs. No photo upload.","inLanguage":"en","image":["https://shuitian23-bot.github.io/printsheet-support/crop-ppi-wide.png","https://shuitian23-bot.github.io/printsheet-support/crop-ppi-tight.png"],"dateModified":"2026-12-15","isPartOf":{"@type":"WebSite","url":"https://shuitian23-bot.github.io/printsheet-support/"},"relatedLink":["https://shuitian23-bot.github.io/printsheet-support/photo-4x6-fit-fill.html","https://shuitian23-bot.github.io/printsheet-support/reprint-photos.html","https://shuitian23-bot.github.io/printsheet-support/print-8x10.html"],"citation":"https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/resize-adjust-resolution/set-image-size-and-resolution.html"}</script>
+<script defer src="print-pixels.js"></script></head>
 <body><header><strong><a href="index.html?lang=en">PrintSheet support</a></strong><a class="language" href="crop-ppi-zh.html" hreflang="zh-Hans">简体中文</a></header>
-<main><h1>Why can a tighter crop look soft in print?</h1><p class="intro">The same 1200 × 1600 px image fills both 90 × 120 mm frames. At 2× the subject looks bigger, but fewer pixels remain inside the frame.</p>
+<main><h1>Photo Print Calculator: Pixels for 4×6, 5×7 and 8×10</h1>
+<p class="px-lead"><a href="#print-pixels">Calculate minimum pixels and zoom limit</a></p>
+<h2>Why can a tighter crop look soft in print?</h2><p class="intro">The same 1200 × 1600 px image fills both 90 × 120 mm frames. At 2× the subject looks bigger, but fewer pixels remain inside the frame.</p>
 <div class="pair"><figure><img src="crop-ppi-wide.png" width="720" height="960" alt="More space around the leaves, with part of the lettering cropped">
 <figcaption><h2>1.25× zoom</h2><span class="number">270 PPI</span>
 <p class="status">No PPI warning</p><p class="dim">Visible pixels<br>960 × 1280 px</p>
@@ -15,6 +18,49 @@
 <p class="status">Low PPI warning</p><p class="dim">Visible pixels<br>600 × 800 px</p>
 <a class="download" download href="crop-ppi-tight.pdf" aria-label="2× A4 sample PDF">A4 sample PDF</a></figcaption></figure></div>
 <p class="caption">Both previews show the frame from a portrait A4 PDF with Exact size and centered Fill. Compare framing here, not physical size or printed sharpness.</p>
+<section id="print-pixels" aria-labelledby="px-title">
+<h2 id="px-title">How many pixels do I need for 4×6, 5×7 or 8×10?</h2>
+<p>At 300 PPI with portrait Fill at 1×, a 4×6 inch print needs at least 1200 × 1800 px, a 5×7 needs 1500 × 2100 px and an 8×10 needs 2400 × 3000 px. Swap the dimensions for landscape.</p>
+<p class="px-muted" id="px-help">Use the imported working copy, up to 4096 px on its longest side. Calculations stay on this page. No photo upload.</p>
+<div class="px-grid">
+<div id="px-inputs" hidden>
+<div class="px-pair">
+<label>Image width (px)<input id="px-width" type="number" inputmode="numeric" min="1" max="4096" step="1" required value="1200" autocomplete="off" aria-describedby="px-help px-error"></label>
+<label>Image height (px)<input id="px-height" type="number" inputmode="numeric" min="1" max="4096" step="1" required value="1600" autocomplete="off" aria-describedby="px-help px-error"></label>
+</div>
+<div class="px-pair">
+<label>Print size<select id="px-frame">
+<option value="90x120">90 × 120 mm</option>
+<option value="4x6">4 × 6 in</option>
+<option value="5x7">5 × 7 in</option>
+<option value="8x10">8 × 10 in</option>
+</select></label>
+<fieldset><legend>Print orientation</legend><div class="px-choices">
+<label><input type="radio" name="px-direction" id="px-portrait" checked><span>Portrait</span></label>
+<label><input type="radio" name="px-direction" id="px-landscape"><span>Landscape</span></label>
+</div></fieldset></div>
+<fieldset><legend>Target resolution</legend><div class="px-choices">
+<label><input type="radio" name="px-goal" id="px-200"><span>200 PPI</span></label>
+<label><input type="radio" name="px-goal" id="px-300" checked><span>300 PPI</span></label>
+</div></fieldset>
+<label for="px-zoom">Zoom after Fill<span id="px-magnification"></span></label>
+<input id="px-zoom" type="range" min="100" max="500" value="125" step="1">
+</div>
+<div id="px-status" aria-live="polite" aria-atomic="true" hidden>
+<p id="px-error" hidden>Enter whole numbers from 1 to 4096 for both dimensions. Use the size after import.</p>
+<div id="px-result">
+<span>Effective resolution</span>
+<div class="px-line"><strong id="px-density"></strong><span id="px-verdict"></span></div>
+<span>Minimum width × height for target</span>
+<strong id="px-needed"></strong>
+<p id="px-advice"></p>
+</div></div></div>
+<p class="px-muted">For one Fill frame, with zoom up to 5× in 0.01× steps. 200 PPI is the app’s warning threshold; 300 is an optional target. Boundary readings can differ by 1 PPI. Enough pixels do not guarantee paper fit or sharpness.</p>
+<details><summary>How do the pixel and zoom limits work?</summary>
+<p>For each axis, multiply inches by target PPI and zoom, then round up to the next whole pixel if needed. Both axes must qualify. Divide the lower of the two pixel densities at 1× by the target PPI, then round down to a hundredth.</p>
+<p><a rel="noreferrer" href="https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/resize-adjust-resolution/set-image-size-and-resolution.html">Adobe: image size and print resolution</a></p></details>
+<a class="store px-store" data-store-cta aria-describedby="region" referrerpolicy="no-referrer" href="https://apps.apple.com/us/app/printsheet/id6823500415?utm_source=printsheet_pixel_calc_en&amp;utm_medium=owned&amp;utm_campaign=px_fill_en_261215&amp;ct=px_fill_en_261215_calc&amp;mt=8">Lay out a photo PDF with PrintSheet · US App Store</a>
+</section>
 <section class="paper"><h2>Check the size first, then the detail</h2>
 <p>These samples have not been tested on paper. Select A4 and Actual Size or 100%. Turn off Fit to Page and borderless expansion. Measure the 100 mm line with a physical ruler, then check the frame width and height. If they differ, check driver scaling and printable margins.</p>
 <a download href="crop-ppi-ruler.pdf">Download the A4 test ruler PDF</a></section>

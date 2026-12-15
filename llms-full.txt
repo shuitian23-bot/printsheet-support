@@ -4,6 +4,8 @@
 
 更新：2026-12-15。不提供自动打印、自动校准、补偿计算或证件照合规认证。
 
+- [打印 4×6、5×7 或 8×10 英寸需要多少像素？](https://shuitian23-bot.github.io/printsheet-support/crop-ppi-zh.html?utm_source=printsheet_llms_zh&utm_medium=owned&utm_campaign=px_fill_zh_261215&frame=4x6#print-pixels): 竖版 1× 铺满、目标 300 PPI 时，4×6 英寸至少需要 1200 × 1800 px，5×7 需要 1500 × 2100 px，8×10 需要 2400 × 3000 px。横版对调宽高。
+- [How many pixels do I need for 4×6, 5×7 or 8×10?](https://shuitian23-bot.github.io/printsheet-support/crop-ppi.html?utm_source=printsheet_llms_en&utm_medium=owned&utm_campaign=px_fill_en_261215&frame=4x6#print-pixels): At 300 PPI with portrait Fill at 1×, a 4×6 inch print needs at least 1200 × 1800 px, a 5×7 needs 1500 × 2100 px and an 8×10 needs 2400 × 3000 px. Swap the dimensions for landscape.
 - [照片放大裁切后，为什么打印可能变糊？](https://shuitian23-bot.github.io/printsheet-support/crop-ppi-zh.html?utm_source=printsheet_llms_zh&utm_medium=owned&utm_campaign=crop_ppi_zh_20261215): 同一张 1200 × 1600 像素的图放进 90 × 120 毫米框，1.25× 显示 270 PPI，无提示；2× 显示 169 PPI，有低 PPI 提示。两份 A4 PDF 均可下载，未做实物试印。
 - [Why can a tighter crop look soft in print?](https://shuitian23-bot.github.io/printsheet-support/crop-ppi.html?utm_source=printsheet_llms_en&utm_medium=owned&utm_campaign=crop_ppi_en_20261215): Same 1200 × 1600 px image, same 90 × 120 mm frame. At 1.25× the display reads 270 PPI without a warning; at 2× it reads 169 PPI with a warning. Both A4 PDFs are available to download. Neither has been tested on paper.
 - [为什么换纸后同样四份照片要分两页？](https://shuitian23-bot.github.io/printsheet-support/reprint-photos-zh.html?utm_source=printsheet_llms_zh&utm_medium=owned&utm_campaign=reprint_zh_20261215): 竖向排两行 135 mm 高的照片框，中间留 3 mm，共需 273 mm。上下边距各 8 mm 时，A4 可用高度为 281 mm，US Letter 只有 263.4 mm。精确尺寸模式会换页，不会把照片框缩小。
