@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta http-equiv="x-dns-prefetch-control" content="off">
+<title>Why can a tighter crop look soft in print? | PrintSheet</title><meta name="description" content="The same 1200 × 1600 px image fills both 90 × 120 mm frames. At 2× the subject looks bigger, but fewer pixels remain inside the frame.">
+<link rel="canonical" href="https://shuitian23-bot.github.io/printsheet-support/crop-ppi.html"><link rel="alternate" hreflang="zh-Hans" href="https://shuitian23-bot.github.io/printsheet-support/crop-ppi-zh.html">
+<link rel="alternate" hreflang="en" href="https://shuitian23-bot.github.io/printsheet-support/crop-ppi.html"><link rel="stylesheet" href="crop-ppi.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Why can a tighter crop look soft in print?", "url": "https://shuitian23-bot.github.io/printsheet-support/crop-ppi.html", "description": "The same 1200 × 1600 px image fills both 90 × 120 mm frames. At 2× the subject looks bigger, but fewer pixels remain inside the frame.", "inLanguage": "en", "image": ["https://shuitian23-bot.github.io/printsheet-support/crop-ppi-wide.png", "https://shuitian23-bot.github.io/printsheet-support/crop-ppi-tight.png"], "dateModified": "2026-12-15", "isPartOf": {"@type": "WebSite", "url": "https://shuitian23-bot.github.io/printsheet-support/"}, "relatedLink": ["https://shuitian23-bot.github.io/printsheet-support/photo-4x6-fit-fill.html", "https://shuitian23-bot.github.io/printsheet-support/reprint-photos.html"]}</script></head>
+<body><header><strong><a href="index.html?lang=en">PrintSheet support</a></strong><a class="language" href="crop-ppi-zh.html" hreflang="zh-Hans">简体中文</a></header>
+<main><h1>Why can a tighter crop look soft in print?</h1><p class="intro">The same 1200 × 1600 px image fills both 90 × 120 mm frames. At 2× the subject looks bigger, but fewer pixels remain inside the frame.</p>
+<div class="pair"><figure><img src="crop-ppi-wide.png" width="720" height="960" alt="More space around the leaves, with part of the lettering cropped">
+<figcaption><h2>1.25× zoom</h2><span class="number">270 PPI</span>
+<p class="status">No PPI warning</p><p class="dim">Visible pixels<br>960 × 1280 px</p>
+<a class="download" download href="crop-ppi-wide.pdf" aria-label="1.25× A4 sample PDF">A4 sample PDF</a></figcaption></figure><figure><img src="crop-ppi-tight.png" width="720" height="960" alt="Tighter crop of the leaves without the heading or caption">
+<figcaption><h2>2× zoom</h2><span class="number">169 PPI</span>
+<p class="status">Low PPI warning</p><p class="dim">Visible pixels<br>600 × 800 px</p>
+<a class="download" download href="crop-ppi-tight.pdf" aria-label="2× A4 sample PDF">A4 sample PDF</a></figcaption></figure></div>
+<p class="caption">Both previews show the frame from a portrait A4 PDF with Exact size and centered Fill. Compare framing here, not physical size or printed sharpness.</p>
+<section class="paper"><h2>Check the size first, then the detail</h2>
+<p>These samples have not been tested on paper. Select A4 and Actual Size or 100%. Turn off Fit to Page and borderless expansion. Measure the 100 mm line with a physical ruler, then check the frame width and height. If they differ, check driver scaling and printable margins.</p>
+<a download href="crop-ppi-ruler.pdf">Download the A4 test ruler PDF</a></section>
+<div class="notes"><section><h2>Need the same print size?</h2>
+<p>Reduce zoom from 2× to 1.25×. You get more space around the leaves and a higher effective PPI. Check the lettering near the edges: both crops trim the image.</p></section>
+<section><h2>Prefer the tight crop?</h2>
+<p>Keep 2× and shrink both frame dimensions proportionally, or start with a more detailed image. Below 200 PPI, PrintSheet warns that a print may look soft. Export still works. Even without a warning, sharpness depends on the image, paper and printer.</p></section></div>
+<div class="row"><p id="region">The link may redirect to a different region. You can also search for PrintSheet in your local App Store and check app ID 6823500415. If unavailable there, try the samples first and skip the purchase.</p>
+<a class="store" data-store-cta aria-describedby="region" referrerpolicy="no-referrer" href="https://apps.apple.com/us/app/printsheet/id6823500415?utm_source=printsheet_ppi_guide_en&amp;utm_medium=owned&amp;utm_campaign=crop_ppi_en_20261215&amp;ct=crop_ppi_en_20261215_guide&amp;mt=8">View PrintSheet on the US App Store</a>
+<a download href="crop-ppi-data.json">Download comparison data (JSON)</a></div>
+<details><summary>How is effective PPI calculated?</summary>
+<p>PPI measures image pixels per inch, not printer dots. PrintSheet uses the imported working copy, up to 4096 pixels on its longest edge. Divide pixel width and height by the respective drawn dimensions in inches before clipping. Use the lower value, then the lowest across copies of that source.</p>
+<p>For these filled frames, visible width gives the same result: 960 ÷ (90 ÷ 25.4) ≈ 270.93; 600 ÷ (90 ÷ 25.4) ≈ 169.33. The display rounds down. The warning uses the unrounded value. Near the threshold, check the in-app reading.</p></details>
+</main><footer><a href="photo-4x6-fit-fill.html">4×6 photos: Fit vs. Fill</a><a href="reprint-photos.html">Reprint on another paper size</a><span>PrintSheet 1.0.0</span><span>Image: PrintSheet demo artwork</span></footer></body></html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta http-equiv="x-dns-prefetch-control" content="off">
+<title>照片放大裁切后，为什么打印可能变糊？ | 印寸</title><meta name="description" content="同一张 1200 × 1600 像素的示例图，放进 90 × 120 毫米的照片框。放大到 2 倍，主体更大，框里留下的像素却更少。">
+<link rel="canonical" href="https://shuitian23-bot.github.io/printsheet-support/crop-ppi-zh.html"><link rel="alternate" hreflang="zh-Hans" href="https://shuitian23-bot.github.io/printsheet-support/crop-ppi-zh.html">
+<link rel="alternate" hreflang="en" href="https://shuitian23-bot.github.io/printsheet-support/crop-ppi.html"><link rel="stylesheet" href="crop-ppi.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "照片放大裁切后，为什么打印可能变糊？", "url": "https://shuitian23-bot.github.io/printsheet-support/crop-ppi-zh.html", "description": "同一张 1200 × 1600 像素的示例图，放进 90 × 120 毫米的照片框。放大到 2 倍，主体更大，框里留下的像素却更少。", "inLanguage": "zh-Hans", "image": ["https://shuitian23-bot.github.io/printsheet-support/crop-ppi-wide.png", "https://shuitian23-bot.github.io/printsheet-support/crop-ppi-tight.png"], "dateModified": "2026-12-15", "isPartOf": {"@type": "WebSite", "url": "https://shuitian23-bot.github.io/printsheet-support/"}, "relatedLink": ["https://shuitian23-bot.github.io/printsheet-support/photo-4x6-fit-fill-zh.html", "https://shuitian23-bot.github.io/printsheet-support/reprint-photos-zh.html"]}</script></head>
+<body><header><strong><a href="index.html?lang=zh">印寸使用支持</a></strong><a class="language" href="crop-ppi.html" hreflang="en">English</a></header>
+<main><h1>照片放大裁切后，为什么打印可能变糊？</h1><p class="intro">同一张 1200 × 1600 像素的示例图，放进 90 × 120 毫米的照片框。放大到 2 倍，主体更大，框里留下的像素却更少。</p>
+<div class="pair"><figure><img src="crop-ppi-wide.png" width="720" height="960" alt="叶片周围留有更多空间，边缘文字部分被裁">
+<figcaption><h2>1.25× 放大</h2><span class="number">270 PPI</span>
+<p class="status">无低 PPI 提示</p><p class="dim">框内像素<br>960 × 1280 px</p>
+<a class="download" download href="crop-ppi-wide.pdf" aria-label="1.25× 下载 A4 样张 PDF">下载 A4 PDF</a></figcaption></figure><figure><img src="crop-ppi-tight.png" width="720" height="960" alt="叶片放大，页眉和下方标题被裁掉">
+<figcaption><h2>2× 放大</h2><span class="number">169 PPI</span>
+<p class="status">低 PPI 提示</p><p class="dim">框内像素<br>600 × 800 px</p>
+<a class="download" download href="crop-ppi-tight.pdf" aria-label="2× 下载 A4 样张 PDF">下载 A4 PDF</a></figcaption></figure></div>
+<p class="caption">取自两份 A4 PDF 的照片框，均为竖向、精确尺寸、居中铺满。屏幕预览仅对比取景，不代表实物大小或清晰度。</p>
+<section class="paper"><h2>先量尺寸，再看细节</h2>
+<p>这两份文件没有做实物试印。打印时选 A4、实际大小或 100%，关闭适合页面和无边距扩印。先用实体尺量纸上的 100 毫米线，再量照片框的宽和高。若尺寸不符，先检查驱动缩放与可打印区域。</p>
+<a download href="crop-ppi-ruler.pdf">下载 A4 测试尺 PDF</a></section>
+<div class="notes"><section><h2>想保留成品尺寸？</h2>
+<p>把放大倍数从 2× 调回 1.25×。叶片周围会多留一些画面，有效 PPI 也会提高。留意边缘文字，两种取景都有裁边。</p></section>
+<section><h2>想保留近景？</h2>
+<p>保留 2×，等比例缩小照片框，或换用细节更多的原图。低于 200 PPI 时，印寸会提示打印可能不够清晰，仍可导出。没有提示也不保证清晰，纸张、打印机和原图都会影响结果。</p></section></div>
+<div class="row"><p id="region">链接可能跳转到其他地区。也可在当地 App Store 搜索 PrintSheet，核对应用 ID 6823500415。若当地未提供，建议先用样张，不要购买。</p>
+<a class="store" data-store-cta aria-describedby="region" referrerpolicy="no-referrer" href="https://apps.apple.com/us/app/printsheet/id6823500415?utm_source=printsheet_ppi_guide_zh&amp;utm_medium=owned&amp;utm_campaign=crop_ppi_zh_20261215&amp;ct=crop_ppi_zh_20261215_guide&amp;mt=8">在美区 App Store 查看 PrintSheet</a>
+<a download href="crop-ppi-data.json">下载对照数据 JSON</a></div>
+<details><summary>有效 PPI 怎么算？</summary>
+<p>PPI 是图像每英寸的像素数，不是打印机的喷墨点数。印寸按导入后的工作副本计算，最长边不超过 4096 像素。用宽、高像素数分别除以裁切前整幅图的绘制宽、高（英寸），取较小值。多份时按同一来源取最低值。</p>
+<p>本例横向也可用框内像素复算：960 ÷ (90 ÷ 25.4) ≈ 270.93；600 ÷ (90 ÷ 25.4) ≈ 169.33。界面向下取整，提示按未取整值判断。临界值请以打印前检查为准。</p></details>
+</main><footer><a href="photo-4x6-fit-fill-zh.html">4×6 照片：完整与铺满</a><a href="reprint-photos-zh.html">换纸重印</a><span>PrintSheet 1.0.0</span><span>示例图：印寸内置素材</span></footer></body></html>

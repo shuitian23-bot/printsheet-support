@@ -1,0 +1,79 @@
+{
+  "example": "PrintSheet 1.0.0 (3)",
+  "mode": "A4 portrait / exact / fill / centered",
+  "physical_print_tested": false,
+  "samples": [
+    {
+      "case": "wide",
+      "cropped": true,
+      "draw_mm": [
+        48.75,
+        73.5,
+        112.5,
+        150
+      ],
+      "frame_mm": [
+        60,
+        88.5,
+        90,
+        120
+      ],
+      "page_mm": [
+        210,
+        297
+      ],
+      "pdf_ppi": 270.9333020978045,
+      "pdf_sha256": "a44f32761c32013ed0425369e5fceda9923905234a676de2a12348ba2d23c86f",
+      "ppi": 270.93333333333334,
+      "shown": 270,
+      "visible_px": [
+        960.0,
+        1280.0
+      ],
+      "warning": false,
+      "whitespace": false,
+      "working_px": [
+        1200,
+        1600
+      ],
+      "zoom": 1.25
+    },
+    {
+      "case": "tight",
+      "cropped": true,
+      "draw_mm": [
+        15,
+        28.5,
+        180,
+        240
+      ],
+      "frame_mm": [
+        60,
+        88.5,
+        90,
+        120
+      ],
+      "page_mm": [
+        210,
+        297
+      ],
+      "pdf_ppi": 169.3333229262747,
+      "pdf_sha256": "9c3630c2a3e676a44ed2245fe85b26faff2678c616fd5740936eab2d686cff20",
+      "ppi": 169.33333333333331,
+      "shown": 169,
+      "visible_px": [
+        600.0,
+        800.0
+      ],
+      "warning": true,
+      "whitespace": false,
+      "working_px": [
+        1200,
+        1600
+      ],
+      "zoom": 2
+    }
+  ],
+  "units": "rectangles: x, y, width, height in mm from top left; effective PPI before display rounding",
+  "warning_when_ppi_below": 200
+}

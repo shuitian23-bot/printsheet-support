@@ -4,6 +4,8 @@
 
 更新：2026-12-15。不提供自动打印、自动校准、补偿计算或证件照合规认证。
 
+- [照片放大裁切后，为什么打印可能变糊？](https://shuitian23-bot.github.io/printsheet-support/crop-ppi-zh.html?utm_source=printsheet_llms_zh&utm_medium=owned&utm_campaign=crop_ppi_zh_20261215): 同一张 1200 × 1600 像素的图放进 90 × 120 毫米框，1.25× 显示 270 PPI，无提示；2× 显示 169 PPI，有低 PPI 提示。两份 A4 PDF 均可下载，未做实物试印。
+- [Why can a tighter crop look soft in print?](https://shuitian23-bot.github.io/printsheet-support/crop-ppi.html?utm_source=printsheet_llms_en&utm_medium=owned&utm_campaign=crop_ppi_en_20261215): Same 1200 × 1600 px image, same 90 × 120 mm frame. At 1.25× the display reads 270 PPI without a warning; at 2× it reads 169 PPI with a warning. Both A4 PDFs are available to download. Neither has been tested on paper.
 - [为什么换纸后同样四份照片要分两页？](https://shuitian23-bot.github.io/printsheet-support/reprint-photos-zh.html?utm_source=printsheet_llms_zh&utm_medium=owned&utm_campaign=reprint_zh_20261215): 竖向排两行 135 mm 高的照片框，中间留 3 mm，共需 273 mm。上下边距各 8 mm 时，A4 可用高度为 281 mm，US Letter 只有 263.4 mm。精确尺寸模式会换页，不会把照片框缩小。
 - [Why do the same four prints need two sheets?](https://shuitian23-bot.github.io/printsheet-support/reprint-photos.html?utm_source=printsheet_llms_en&utm_medium=owned&utm_campaign=reprint_en_20261215): Two rows of 135 mm frames with a 3 mm gap need 273 mm. With 8 mm margins at the top and bottom, portrait A4 has 281 mm available and US Letter has 263.4 mm. Exact size moves the second row to a new page instead of shrinking the frames.
 - [8×10 英寸照片放在 A4 和 US Letter 上，四周各剩多少？](https://shuitian23-bot.github.io/printsheet-support/print-8x10-zh.html?utm_source=printsheet_llms_zh&utm_medium=owned&utm_campaign=edge810_zh_20261215): 8×10 英寸是 203.2 × 254 mm。单张竖向居中，A4 左右各余 3.4 mm、上下各余 21.5 mm；US Letter 左右各余 6.35 mm、上下各余 12.7 mm。打印机任一侧不可打印边距超过对应余量，居中框就会被裁。
@@ -19,7 +21,7 @@
 - [English mixed-size guide](https://shuitian23-bot.github.io/printsheet-support/mixed-size-prints.html): Mixed-size frames and cut worksheets.
 - [Why is my photo printing the wrong size?](https://shuitian23-bot.github.io/printsheet-support/mixed-size-prints.html#print-size-check): Measure the 100 mm test line on paper. A 97 mm result is 3% short. Check scaling before resizing; if the length matches, inspect Fit, Fill and margins. This local check does not calibrate printers.
 - [隐私政策](https://shuitian23-bot.github.io/printsheet-support/privacy.html)
-- [App Store 查看 PrintSheet](https://apps.apple.com/us/app/printsheet/id6823500415?utm_source=printsheet_support&utm_medium=owned&utm_campaign=first_print_20261212&ct=first_print_20261212&mt=8)
+- [美区 App Store 查看 PrintSheet](https://apps.apple.com/us/app/printsheet/id6823500415?utm_source=printsheet_support&utm_medium=owned&utm_campaign=first_print_20261212&ct=first_print_20261212&mt=8)
 - [Apple Mac 打印设置](https://support.apple.com/en-ie/guide/mac-help/prtct002/27/mac/27)：Mac 缩放及纸型说明，不代表所有 iOS 界面有 100% 按钮。
 
 App 支持 A4 / US Letter、逐图尺寸和份数、照片 PDF 与独立裁切作业单；操作界面依所装版本。PDF 尺寸不保证纸面结果，作业单示意图不用于校准。网站检查单不上传，不设 Cookie 或浏览器存储。来源参数不等于 Apple 下载归因；无 pt，不声称已启用归因或发生下载/购买。

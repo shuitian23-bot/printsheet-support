@@ -1,0 +1,23 @@
+
+*{box-sizing:border-box}body{margin:0;font:16px/1.56 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:#152c2c;background:white}
+main,header,footer{width:min(100% - 40px,1000px);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:15px}
+header,footer{padding:16px 0;border-bottom:1px solid #c7d6d2}header strong{font-size:21px}header span{font-weight:400;font-size:16px}
+a{color:#006561;text-underline-offset:4px;font-weight:600}a:focus-visible{outline:3px solid #c15e12;outline-offset:4px}
+h1,h2,h3,p,figure{margin:0}h1{margin:28px 0 8px;font-size:36px;line-height:1.2}h2{font-size:21px;line-height:1.35}
+.intro{max-width:80ch;color:#415553}.pair,.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.pair{margin:26px auto 14px}figure{display:grid;grid-template-columns:48% auto;gap:18px;align-items:center;border-top:3px solid #147568;padding-top:16px}
+figure+figure{border-color:#b35114}img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;background:#f4f2eb}
+.number{display:block;font-size:34px;line-height:1.25;font-weight:710;font-variant-numeric:tabular-nums;margin:8px auto 3px}
+.status{font-weight:650;color:#00625a}figure+figure .status{color:#a2410c}.dim{font-size:15px;color:#405653;margin:10px 0 14px}
+.download,.store{display:inline-block;padding:10px 14px;border-radius:5px;text-decoration:none;background:#e6f4ef}
+.download:hover{background:#cfece8}.store{background:#075b56;color:white;text-align:center}.store:hover{background:#00423d}
+.caption,footer{font-size:14px;color:#465d5b}.paper{background:#eff5f5;padding:18px 22px;border-left:4px solid #436d6b;margin:24px 0}
+.paper p,.notes p{margin-top:7px}.paper a{display:inline-block;margin-top:10px}.row{margin:22px 0;flex-wrap:wrap}.notes{padding:6px 0 10px}
+details{border-top:1px solid #d0dad7;padding:18px 0}summary{cursor:pointer;font-weight:650;color:#115e59}details p{max-width:86ch;margin-top:8px}
+footer{border-top:1px solid #d0dad7;border-bottom:0;flex-wrap:wrap}.numbers{font-variant-numeric:tabular-nums}
+@media(max-width:920px){figure{display:block}img{width:100%;max-width:330px}figcaption{padding-top:10px}h1{font-size:30px}}
+@media(max-width:600px){main,header,footer{width:calc(100% - 32px)}.pair{gap:14px;margin-top:18px}figure{padding-top:10px}h1{font-size:25px;margin-top:20px}
+header strong{font-size:18px}header span,.dim{font-size:14px}h2{font-size:18px}.intro,.notes,.paper{font-size:15px}.notes{grid-template-columns:1fr;gap:18px}
+.paper{padding:14px;margin:18px 0}.number{font-size:25px}.status{font-size:14px}.download{width:100%;padding:10px 3px;font-size:14px;text-align:center}
+.store{width:100%}.row{gap:14px}.dim{margin:6px 0 10px}.numbers{display:block}}
+@media(max-width:350px){.pair{gap:10px}.number{font-size:22px}.status,.dim{font-size:13px}}
