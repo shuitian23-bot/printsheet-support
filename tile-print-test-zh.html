@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>免费分纸试印：海报与 1:1 布袋纸样 | 印寸支持</title>
-<meta name="description" content="免费下载海报和 1:1 布袋纸样 PDF，分 4 张 A4 或 US Letter 试印，先量 50 mm 测试线。仅为独立样张，印寸在售版不能分纸。">
+<title>100% 打印实测：纸样缩放与海报接缝检查 | 印寸支持</title>
+<meta name="description" content="下载 A4 或 US Letter 海报与 1:1 布袋纸样 PDF，输入横纵实测值，检查缩放、10 mm 重叠与错位，在本地复制复打检查单。独立免费样张，印寸不能分纸。">
 <link rel="canonical" href="https://shuitian23-bot.github.io/printsheet-support/tile-print-test-zh.html">
 <link rel="alternate" hreflang="en" href="https://shuitian23-bot.github.io/printsheet-support/tile-print-test.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://shuitian23-bot.github.io/printsheet-support/tile-print-test-zh.html">
@@ -16,9 +16,9 @@
   "@type": "WebPage",
   "url": "https://shuitian23-bot.github.io/printsheet-support/tile-print-test-zh.html",
   "inLanguage": "zh-Hans",
-  "name": "免费分纸试印：海报与 1:1 布袋纸样",
-  "description": "免费下载海报和 1:1 布袋纸样 PDF，分 4 张 A4 或 US Letter 试印，先量 50 mm 测试线。仅为独立样张，印寸在售版不能分纸。",
-  "dateModified": "2026-12-14",
+  "name": "100% 打印实测：纸样缩放与海报接缝检查",
+  "description": "下载 A4 或 US Letter 海报与 1:1 布袋纸样 PDF，输入横纵实测值，检查缩放、10 mm 重叠与错位，在本地复制复打检查单。独立免费样张，印寸不能分纸。",
+  "dateModified": "2026-12-16",
   "isAccessibleForFree": true,
   "associatedMedia": [
     {
@@ -47,6 +47,7 @@
     }
   ]
 }</script>
+<script defer src="proof-scale.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">跳至试印样张</a>
@@ -57,10 +58,10 @@
 </header>
 <main id="main">
 <div class="intro">
-  <h1>免费分纸试印</h1>
+  <h1>100% 打印实测：纸样缩放与海报接缝检查</h1>
   <p>仅提供独立的免费 PDF 验证样张。<strong>印寸在售版不能分纸。</strong>无需购买 App，不预售。</p>
 </div>
-<p class="tip">每份 PDF 共 <strong>4 张</strong>，重叠 <strong>10 mm</strong>。先只印第 1 页（A1），用尺量页脚的 <strong>50 mm</strong> 测试线。</p>
+<p class="tip">每份 PDF 共 <strong>4 张</strong>，重叠 <strong>10 mm</strong>。先只印第 1 页（A1），用尺量页脚的 <strong>50 mm</strong> 测试线。 <a href="#proof-scale">已试印？核对横纵尺寸</a></p>
 <div class="samples">
 <article id="poster">
   <img src="tile-poster.jpg" width="449" height="560" alt="山峰、落日和湖面的海报全图">
@@ -75,6 +76,49 @@
     <a download="tile-pattern-letter.pdf" aria-label="布袋纸样 · 1:1 · US Letter PDF" href="tile-pattern-letter.pdf?utm_source=printsheet_tile_zh&amp;utm_medium=owned&amp;utm_campaign=tile_proof_zh_20261214&amp;from=pattern_letter_zh">US Letter PDF</a></div>
 </article>
 </div>
+<section id="proof-scale" aria-labelledby="proof-heading">
+  <h2 id="proof-heading">100% 打印后，尺寸对吗？</h2>
+  <p>用实体尺量线中心距。分纸样张先核 50 mm 页脚横线，它不能验证纵向。</p>
+  <div id="proof-fields" hidden>
+    <div class="proof-controls">
+      <label>测量位置<select id="proof-sample">
+        <option value="a1">海报或纸样 · A1 黑角标</option>
+        <option value="square">纸样 · 50 mm 方框</option>
+        <option value="body">拼后 · 袋身黑实线</option>
+        <option value="poster">拼后 · 海报图面</option>
+        <option value="ruler">单页 · A4 测试尺方框</option>
+        <option value="frame">单页 · 8×10 英寸居中框</option>
+      </select></label>
+      <label>纸型<select id="proof-paper"><option value="a4">A4</option><option value="letter">US Letter</option></select></label>
+    </div>
+    <p><strong id="proof-target"></strong> <span id="proof-guide"></span></p>
+    <p id="proof-tile">仅为独立试印样张，印寸不能分纸。</p>
+    <p id="proof-ruler-link"><a download href="crop-ppi-ruler.pdf">下载 A4 测试尺 PDF</a></p>
+    <p id="proof-frame-links"><a download href="frame-8x10-a4.pdf">A4 PDF</a> · <a download href="frame-8x10-letter.pdf">US Letter PDF</a></p>
+    <div class="proof-pair">
+      <label>横向 (mm)<input autocomplete="off" inputmode="decimal" id="proof-width" aria-describedby="proof-error"></label>
+      <label>纵向 (mm)<input autocomplete="off" inputmode="decimal" id="proof-height" aria-describedby="proof-error"></label>
+    </div>
+    <div id="proof-join" class="proof-pair" hidden>
+      <label>重叠量 (mm，可选)<input autocomplete="off" inputmode="decimal" id="proof-overlap" aria-describedby="proof-error"></label>
+      <label class="proof-step"><input type="checkbox" id="proof-step">图线在接缝处错开</label>
+    </div>
+    <p id="proof-error" role="status"></p>
+    <div id="proof-result" hidden>
+      <div role="status" aria-atomic="true"><h3 id="proof-title"></h3><p id="proof-ratios"></p><p id="proof-next"></p></div>
+      <button id="proof-copy" type="button">复制匿名检查单</button>
+      <span id="proof-status" role="status"></span>
+      <textarea id="proof-list" rows="8" readonly aria-label="匿名检查单" hidden></textarea>
+    </div>
+    <p class="small">实测 ÷ 目标。同向偏差且两轴比例相差不超过 0.5 个百分点时提示疑似等比。重叠量不等于 10 mm 或图线错位时优先查接缝。仅供排查，不是合格标准。</p>
+    <p class="small" id="proof-limit">只在本页计算，不上传、不自动发送。不做校准，不要拉伸图片补偿。</p>
+    <div id="proof-single" hidden>
+      <p>只需单页照片排版？印寸可导出照片 PDF，不能分纸。若当地商店不可用，请跳过购买。</p>
+      <a referrerpolicy="no-referrer" data-store-cta href="https://apps.apple.com/us/app/printsheet/id6823500415?utm_source=printsheet_proof_single_zh&amp;utm_medium=owned&amp;utm_campaign=proof_scale_zh_261216&amp;ct=proof_scale_zh_261216&amp;mt=8">单页照片排版 · 美区 App Store</a>
+    </div>
+  </div>
+  <noscript><p>请按下方步骤手动复核。</p></noscript>
+</section>
 <section class="steps">
   <h2>先验尺寸，再拼接</h2>
   <ol>

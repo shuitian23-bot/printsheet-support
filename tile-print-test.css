@@ -24,6 +24,29 @@ li { margin-left: 24px; padding-left: 4px; font-size: 16px; }
 li::marker { font-weight: 700; color: #11635f; }
 .feedback p { max-width: 78ch; margin: 12px 0; }
 .mail { display: flex; flex-wrap: wrap; gap: 0 24px; font-weight: 600; }
+#proof-scale { font-size: 16px; }
+#proof-scale p { margin: 10px 0; }
+#proof-fields { max-width: 790px; }
+.proof-controls, .proof-pair { display: grid; gap: 12px; margin: 16px 0; grid-template-columns: minmax(0,2fr) minmax(0,1fr); }
+.proof-pair { grid-template-columns: repeat(2,minmax(0,1fr)); }
+#proof-scale label { font-weight: 600; font-size: 15px; }
+#proof-scale :is(select,input:not([type=checkbox]),textarea) { width: 100%; min-width: 0; display: block; font: inherit; font-size: 16px; font-weight: 400; background: #fff; color: var(--ink); border: 1px solid #758698; border-radius: 4px; padding: 8px; min-height: 46px; margin-top: 4px; }
+#proof-scale :is(input,select,textarea):focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.proof-step { display: flex; align-items: center; gap: 8px; min-height: 44px; }
+#proof-step { width: 20px; height: 20px; flex-shrink: 0; accent-color: #11635f; }
+#proof-target { display: block; font-size: 22px; color: #11635f; }
+#proof-result { border-left: 4px solid #926322; padding: 14px 16px; background: #fff; }
+#proof-result[data-outcome=match] { border-color: #11635f; }
+#proof-title { margin: 0; font-size: 19px; }
+#proof-ratios { white-space: pre-line; font-variant-numeric: tabular-nums; }
+#proof-copy { color: #fff; border: 0; border-radius: 5px; background: #11635f; min-height: 46px; padding: 8px 14px; }
+#proof-error { color: #88451a; }
+#proof-tile, #proof-status { color: var(--muted); font-size: 15px; }
+#proof-single { border-top: 1px solid var(--line); margin-top: 18px; }
+@media (max-width: 560px) {
+  .proof-controls, #proof-join { grid-template-columns: minmax(0,1fr); }
+  #proof-status { display: block; }
+}
 @media (max-width: 1000px) {
   article { grid-template-columns: 32% 1fr; gap: 16px; }
   article img { grid-row: auto; }

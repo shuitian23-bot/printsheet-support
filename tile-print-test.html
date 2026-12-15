@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free tile print test: poster &amp; 1:1 tote pattern | PrintSheet Support</title>
-<meta name="description" content="Print a free poster or sewing pattern on four A4 or US Letter sheets. Check the 50 mm line first. Standalone PDFs only. PrintSheet does not tile prints.">
+<title>100% print check: pattern scale and poster seams | PrintSheet Support</title>
+<meta name="description" content="Check scale and 10 mm seams on free A4 or US Letter poster and tote PDFs. Measure both axes and copy a local reprint checklist. PrintSheet cannot tile prints.">
 <link rel="canonical" href="https://shuitian23-bot.github.io/printsheet-support/tile-print-test.html">
 <link rel="alternate" hreflang="en" href="https://shuitian23-bot.github.io/printsheet-support/tile-print-test.html">
 <link rel="alternate" hreflang="zh-Hans" href="https://shuitian23-bot.github.io/printsheet-support/tile-print-test-zh.html">
@@ -16,9 +16,9 @@
   "@type": "WebPage",
   "url": "https://shuitian23-bot.github.io/printsheet-support/tile-print-test.html",
   "inLanguage": "en",
-  "name": "Free tile print test: poster & 1:1 tote pattern",
-  "description": "Print a free poster or sewing pattern on four A4 or US Letter sheets. Check the 50 mm line first. Standalone PDFs only. PrintSheet does not tile prints.",
-  "dateModified": "2026-12-14",
+  "name": "100% print check: pattern scale and poster seams",
+  "description": "Check scale and 10 mm seams on free A4 or US Letter poster and tote PDFs. Measure both axes and copy a local reprint checklist. PrintSheet cannot tile prints.",
+  "dateModified": "2026-12-16",
   "isAccessibleForFree": true,
   "associatedMedia": [
     {
@@ -47,6 +47,7 @@
     }
   ]
 }</script>
+<script defer src="proof-scale.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to samples</a>
@@ -57,10 +58,10 @@
 </header>
 <main id="main">
 <div class="intro">
-  <h1>Free tile print test</h1>
+  <h1>100% print check: pattern scale and poster seams</h1>
   <p>These are standalone PDF samples. <strong>PrintSheet cannot tile prints.</strong> No app purchase needed. No preorders.</p>
 </div>
-<p class="tip">Each PDF uses <strong>4 sheets</strong> with a <strong>10 mm overlap</strong>. Print page 1 (A1) first and measure the <strong>50 mm</strong> line at the bottom.</p>
+<p class="tip">Each PDF uses <strong>4 sheets</strong> with a <strong>10 mm overlap</strong>. Print page 1 (A1) first and measure the <strong>50 mm</strong> line at the bottom. <a href="#proof-scale">Already printed? Check both axes</a></p>
 <div class="samples">
 <article id="poster">
   <img src="tile-poster.jpg" width="449" height="560" alt="Cinder Lake poster with a sun above the mountains">
@@ -75,6 +76,49 @@
     <a download="tile-pattern-letter.pdf" aria-label="Tote pattern · 1:1 · US Letter PDF" href="tile-pattern-letter.pdf?utm_source=printsheet_tile_en&amp;utm_medium=owned&amp;utm_campaign=tile_proof_en_20261214&amp;from=pattern_letter_en">US Letter PDF</a></div>
 </article>
 </div>
+<section id="proof-scale" aria-labelledby="proof-heading">
+  <h2 id="proof-heading">Did it print at 100%?</h2>
+  <p>Use a physical ruler between line centers. On tiled samples, check the 50 mm footer first. It measures width only.</p>
+  <div id="proof-fields" hidden>
+    <div class="proof-controls">
+      <label>Measure<select id="proof-sample">
+        <option value="a1">Poster or tote · A1 trim marks</option>
+        <option value="square">Tote · 50 mm square</option>
+        <option value="body">Joined · tote cut outline</option>
+        <option value="poster">Joined · poster image</option>
+        <option value="ruler">Single sheet · A4 ruler square</option>
+        <option value="frame">Single sheet · 8×10 inch frame</option>
+      </select></label>
+      <label>Paper<select id="proof-paper"><option value="a4">A4</option><option value="letter">US Letter</option></select></label>
+    </div>
+    <p><strong id="proof-target"></strong> <span id="proof-guide"></span></p>
+    <p id="proof-tile">Independent test PDFs only. PrintSheet cannot tile prints.</p>
+    <p id="proof-ruler-link"><a download href="crop-ppi-ruler.pdf">Download A4 ruler PDF</a></p>
+    <p id="proof-frame-links"><a download href="frame-8x10-a4.pdf">A4 PDF</a> · <a download href="frame-8x10-letter.pdf">US Letter PDF</a></p>
+    <div class="proof-pair">
+      <label>Width (mm)<input autocomplete="off" inputmode="decimal" id="proof-width" aria-describedby="proof-error"></label>
+      <label>Height (mm)<input autocomplete="off" inputmode="decimal" id="proof-height" aria-describedby="proof-error"></label>
+    </div>
+    <div id="proof-join" class="proof-pair" hidden>
+      <label>Overlap (mm, optional)<input autocomplete="off" inputmode="decimal" id="proof-overlap" aria-describedby="proof-error"></label>
+      <label class="proof-step"><input type="checkbox" id="proof-step">Lines step at a seam</label>
+    </div>
+    <p id="proof-error" role="status"></p>
+    <div id="proof-result" hidden>
+      <div role="status" aria-atomic="true"><h3 id="proof-title"></h3><p id="proof-ratios"></p><p id="proof-next"></p></div>
+      <button id="proof-copy" type="button">Copy anonymous checklist</button>
+      <span id="proof-status" role="status"></span>
+      <textarea id="proof-list" rows="8" readonly aria-label="Anonymous checklist" hidden></textarea>
+    </div>
+    <p class="small">Measured ÷ target. Changes in the same direction within 0.5 percentage points of each other suggest uniform scaling. Check seams first for a visible step or overlap other than 10 mm. These are clues, not tolerances.</p>
+    <p class="small" id="proof-limit">Local calculation only. No upload or automatic sending. Not calibration. Do not stretch the image to compensate.</p>
+    <div id="proof-single" hidden>
+      <p>For single-sheet photo layouts, PrintSheet exports photo PDFs. It cannot tile prints. Skip purchase if unavailable locally.</p>
+      <a referrerpolicy="no-referrer" data-store-cta href="https://apps.apple.com/us/app/printsheet/id6823500415?utm_source=printsheet_proof_single_en&amp;utm_medium=owned&amp;utm_campaign=proof_scale_en_261216&amp;ct=proof_scale_en_261216&amp;mt=8">Single-sheet photo layouts · US App Store</a>
+    </div>
+  </div>
+  <noscript><p>Use the manual checks below.</p></noscript>
+</section>
 <section class="steps">
   <h2>Check the scale, then assemble</h2>
   <ol>
