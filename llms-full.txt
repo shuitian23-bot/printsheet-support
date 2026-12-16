@@ -33,7 +33,7 @@
 - [English mixed-size guide](https://shuitian23-bot.github.io/printsheet-support/mixed-size-prints.html): Mixed-size frames and cut worksheets.
 - [Why is my photo printing the wrong size?](https://shuitian23-bot.github.io/printsheet-support/mixed-size-prints.html#print-size-check): Measure the 100 mm test line on paper. A 97 mm result is 3% short. Check scaling before resizing; if the length matches, inspect Fit, Fill and margins. This local check does not calibrate printers.
 - [隐私政策](https://shuitian23-bot.github.io/printsheet-support/privacy.html)
-- [美区 App Store 查看 PrintSheet](https://apps.apple.com/us/app/printsheet/id6823500415?utm_source=printsheet_support&utm_medium=owned&utm_campaign=first_print_20261212&ct=first_print_20261212&mt=8)
+- [美区 App Store 查看 PrintSheet](https://apps.apple.com/us/app/printsheet/id6823500415?utm_source=printsheet_support&utm_medium=owned&utm_campaign=first_print_20261212&pt=128965432&ct=first_print_20261212&mt=8)
 - [Apple Mac 打印设置](https://support.apple.com/en-ie/guide/mac-help/prtct002/27/mac/27)：Mac 缩放及纸型说明，不代表所有 iOS 界面有 100% 按钮。
 
 App 支持 A4 / US Letter、逐图尺寸和份数、照片 PDF 与独立裁切作业单；操作界面依所装版本。PDF 尺寸不保证纸面结果，作业单示意图不用于校准。网站检查单不上传，不设 Cookie 或浏览器存储。来源参数不等于 Apple 下载归因；无 pt，不声称已启用归因或发生下载/购买。
