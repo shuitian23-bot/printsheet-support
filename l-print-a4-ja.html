@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>L判写真をA4に4枚印刷する方法｜89×127 mmの無料テストPDF | PrintSheet</title>
+  <meta name="description" content="A4用紙にL判写真を4枚並べるときの余白と間隔を、無料のテストPDFで確認。100 mmの目盛りと縦127 mmの枠を測り、印刷時の縮小や拡大を見分けます。">
+  <link rel="canonical" href="https://shuitian23-bot.github.io/printsheet-support/l-print-a4-ja.html">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="l-print-a4.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","inLanguage":"ja","headline":"L判写真をA4に4枚印刷する方法","url":"https://shuitian23-bot.github.io/printsheet-support/l-print-a4-ja.html","datePublished":"2026-12-16","dateModified":"2026-12-16","description":"A4用紙にL判写真を4枚並べるときの余白と間隔を、無料のテストPDFで確認。100 mmの目盛りと縦127 mmの枠を測り、印刷時の縮小や拡大を見分けます。","author":{"@type":"Organization","name":"PrintSheet","url":"https://shuitian23-bot.github.io/printsheet-support/"},"image":"https://shuitian23-bot.github.io/printsheet-support/l-print-a4-100.png","hasPart":{"@type":"DigitalDocument","name":"A4・L判4面テストPDF","url":"https://shuitian23-bot.github.io/printsheet-support/l-print-a4-100.pdf","encodingFormat":"application/pdf","isAccessibleForFree":true}}</script>
+  <script defer src="l-print-a4.js"></script>
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+  <a class="wordmark" href="index.html?utm_source=printsheet_l_ja&amp;utm_medium=owned&amp;utm_campaign=l_a4_ja_261216" lang="en">PrintSheet</a>
+  <nav aria-label="ページ内リンク"><a href="#test">試し刷り</a><a href="#photos">写真を並べる</a></nav>
+</header>
+<main>
+  <div class="intro">
+    <p>写真プリントのサイズガイド</p>
+    <h1>L判写真をA4に<wbr><span>4枚印刷する方法</span></h1>
+  </div>
+  <section class="sample" aria-label="4面の配置">
+    <div>
+      <p><strong>写真は L 判（89 × 127 mm）、用紙は A4（210 × 297 mm）</strong>を選びます。A4 を縦にして、縦向きの写真を横 2 枚、縦 2 枚に並べます。</p>
+      <p>このテスト用紙では、左右の余白が各 10.25 mm、上下は各 19.5 mm。写真の間に横 1.5 mm、縦 4 mm のすき間が残ります。印刷できる範囲が狭い機種では端が欠ける場合があります。</p>
+      <a class="cta" id="test-pdf" href="l-print-a4-100.pdf?utm_source=printsheet_l_ja&amp;utm_medium=owned&amp;utm_campaign=l_a4_ja_261216" download="l-print-a4-100.pdf">無料のテストPDFをダウンロード</a>
+      <p class="note">A4・1ページ。空の枠と目盛りのみで、アプリは不要です。写真入りの作例やアプリからの出力見本ではありません。</p>
+    </div>
+    <figure>
+      <img src="l-print-a4-100.png" width="2100" height="2970" alt="A4縦の白紙にL判の枠が2列2段、下部に100 mmの目盛り">
+      <figcaption>プレビュー。画面ではなく印刷した紙で測ります。</figcaption>
+    </figure>
+  </section>
+  <section id="test" class="flow">
+    <h2>試し刷りでサイズを確かめる</h2>
+    <ol>
+      <li>PDF を開き、A4 縦・用紙 1 枚に 1 ページを指定します。4 面はすでに配置済みです。</li>
+      <li>「実際のサイズ」または 100% を選びます。「用紙に合わせる」とフチなし拡大はオフにします。倍率を指定できない場合は、倍率を選べる PDF 閲覧ソフトから印刷します。</li>
+      <li>定規で下の目盛りの 0 から 100 までと、左上の枠の縦の長さを測ります。線の中心から中心までで、それぞれ 100 mm と 127 mm が目安です。</li>
+    </ol>
+    <div id="measure" hidden>
+      <p>実測値を入れると、横と縦の印刷倍率を別々に確認できます。入力した数値は送信されません。</p>
+      <div class="checks">
+        <label for="ruler">横の目盛り（mm）<br><input id="ruler" type="text" inputmode="decimal" maxlength="8" placeholder="例：100" autocomplete="off"></label>
+        <label for="side">枠の縦の長さ（mm）<br><input id="side" type="text" inputmode="decimal" maxlength="8" placeholder="例：127" autocomplete="off"></label>
+        <button type="button" id="example">縮小された例を試す</button>
+      </div>
+      <output id="result" for="ruler side" aria-live="polite"></output>
+    </div>
+    <p class="note">横が 97 mm なら横方向は 97% です。縦も同じ割合で縮んだ場合、L 判の枠は約 86.3 × 123.2 mm になります。写真のサイズを変える前に、印刷時の倍率を見直してください。</p>
+  </section>
+  <section id="photos" class="flow">
+    <h2>自分の写真を並べてPDFにする</h2>
+    <p>iPhone・iPad で PrintSheet を使う場合は、写真を選び、用紙を A4 縦にします。すべて同じサイズなら「Exact size」で単位を mm、幅を 89、高さを 127 にします。</p>
+    <p>写真 4 枚を各 1 部、または同じ写真 1 枚を 4 部にします。余白や間隔によっては複数ページになるので、プレビューで 1 ページに収まることを確認して「Create print PDF」を選びます。</p>
+    <p>写真全体を残す「Fit」では、枠の中に白い余白ができることがあります。「Fill」では枠いっぱいに広がる代わりに、写真の端が切れる場合があります。</p>
+    <p><strong>PrintSheet は買い切りの有料アプリです。</strong>バージョン 1.0.0 の表示言語は英語と中国語です。日本語の説明はこのページでご覧いただけます。</p>
+    <a class="cta" id="store" href="https://apps.apple.com/jp/app/printsheet/id6823500415?utm_source=printsheet_l_ja&amp;utm_medium=owned&amp;utm_campaign=l_a4_ja_261216&amp;ct=l_a4_ja_261216&amp;mt=8" referrerpolicy="no-referrer">日本のApp Storeで価格と詳細を見る</a>
+    <p><a href="mixed-size-prints.html?utm_source=printsheet_l_ja&amp;utm_medium=owned&amp;utm_campaign=l_a4_ja_261216#app-preview">実際のアプリ画面を見る（英語）</a></p>
+  </section>
+  <section class="flow" aria-label="参考資料">
+    <p class="note">参考：<a href="https://wps-jp.fujifilm.com/print/print/">富士フイルムのプリントサイズ表</a>、<a href="https://helpx.adobe.com/jp/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html">Adobe Acrobat の印刷倍率設定</a>。テスト用紙は PrintSheet が独自に作成したものです。</p>
+  </section>
+</main>
+<footer><span>PrintSheet · 2026-12-16</span><a href="privacy.html">プライバシー（英語・中国語）</a></footer>
+</div>
+</body>
+</html>

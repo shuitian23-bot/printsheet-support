@@ -4,6 +4,8 @@
 
 更新：2026-12-16。不提供自动打印、自动校准、补偿计算或证件照合规认证。
 
+- [L判写真をA4に4枚印刷する方法（日本語）](https://shuitian23-bot.github.io/printsheet-support/l-print-a4-ja.html?utm_source=printsheet_l_full_ja&utm_medium=owned&utm_campaign=l_a4_ja_261216)：89 × 127 mm の枠を2列2段に配置した無料のテストPDF。横100 mmと縦127 mmの実測で印刷倍率を確認。アプリの表示は英語・中国語。
+
 - [How can I print a 4×6 group photo without cutting anyone off?](https://shuitian23-bot.github.io/printsheet-support/photo-4x6-fit-fill.html?utm_source=printsheet_keep46_full_en&utm_medium=owned&utm_campaign=keep46_en_261216#keep46): Choose Fit. On a landscape 6×4 inch sheet, a 16:9 group photo leaves about 7.94 mm of white space above and below. Centered Fill cuts about 14.11 mm off each side of the enlarged image, or 7.81% of the original width per side. Compare both orientations by aspect ratio, in inches or mm. Web estimate only. Assumes a centered image on the full sheet, with no extra zoom. Printer margins, borderless enlargement and automatic scaling can change the print. Check the preview and test one copy.
 - [4×6 照片怎样留白不裁人？](https://shuitian23-bot.github.io/printsheet-support/photo-4x6-fit-fill-zh.html?utm_source=printsheet_keep46_full_zh&utm_medium=owned&utm_campaign=keep46_zh_261216#keep46): 选完整模式。16:9 合照横放在 6×4 英寸纸上，上下各留白约 7.94 mm。居中铺满会从放大图左右各裁掉约 14.11 mm，相当于原图宽度的 7.81%（每侧）。 按宽高比比较两种纸张方向，可选毫米或英寸。仅为网页估算。 按整张纸、居中、无额外缩放估算。设备边距、无边距扩印和自动缩放会改变实印结果，请检查预览并试印一张。
 - [50 × 80 mm 小卡在 A4 上能排几张？](https://shuitian23-bot.github.io/printsheet-support/reprint-photos-zh.html?utm_source=printsheet_grid_full_zh&utm_medium=owned&utm_campaign=trim_grid_zh_261216#trim-grid): 竖向 A4 四边各留 8 mm，可用区为 194 × 281 mm。间距 3 mm 时，原方向 3 列 3 行共 9 张；全部转 90° 后 2 列 5 行共 10 张，居中后可用区内左右各余 15.5 mm，上下各余 9.5 mm。 只比较两种同向网格，不保证最多。网页估算，App 不自动转框。

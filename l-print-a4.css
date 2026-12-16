@@ -1,0 +1,46 @@
+body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;font-size:16px;line-height:1.85;background:#fafbf9;color:#142c36}
+body :is(h1,h2,h3,p,a,button,span,label,input){letter-spacing:0}
+.wrap{max-width:960px}
+nav{display:flex;gap:22px;flex-wrap:wrap;font-size:14px}
+main{padding-bottom:36px}
+.intro{padding:34px 0 16px}
+.intro p{margin:0 0 6px;color:#11695d;font-weight:600}
+h1{font-size:38px;line-height:1.42;max-width:none;margin:0}
+h1 span{display:inline-block}
+figcaption{text-wrap:balance}
+h2{font-size:23px;line-height:1.5;margin:0 0 12px}
+p{margin:8px 0 16px}
+strong{font-weight:650}
+a{color:#135b87}
+.sample{display:grid;grid-template-columns:minmax(0,1fr) 254px;align-items:center;gap:54px;padding:0 0 32px}
+figure{margin:0;text-align:center;max-width:274px}
+figure img{display:block;width:100%;height:auto;background:white;box-shadow:0 3px 12px #142c3617;border:1px solid #d1d9d6}
+figcaption{font-size:13px;color:#4d6669;padding-top:8px}
+.cta{display:inline-flex;min-height:48px;align-items:center;justify-content:center;background:#076858;color:white;padding:9px 18px;font-weight:600;line-height:1.5;border-radius:6px;text-decoration:none;text-align:center}
+.cta:hover{background:#034c43}
+.note{color:#496168;font-size:14px}
+.flow{border-top:1px solid #cbd6d4;padding:30px 0;scroll-margin-top:8px}
+.flow p{max-width:53em}
+ol{padding-left:1.6em;margin:14px 0 22px}
+li+li{margin-top:7px}
+.checks{display:flex;flex-wrap:wrap;align-items:end;gap:16px;margin-top:18px}
+label{display:block;font-size:15px;font-weight:600}
+input{font:inherit;background:white;color:inherit;border:1px solid #8ea7a7;padding:8px 12px;border-radius:5px;width:10rem;font-variant-numeric:tabular-nums}
+input:focus-visible{outline:3px solid #16706a;outline-offset:2px}
+button#example{color:#135b87;background:transparent;text-decoration:underline;text-underline-offset:4px;padding:5px 0;min-height:44px;font-size:15px}
+output{display:block;padding:15px 18px;margin-top:14px;line-height:1.7;background:#eaf4f1;border-left:3px solid #197867;font-variant-numeric:tabular-nums}
+output[data-state=warn]{border-color:#a96114;background:#fff3e3}
+#photos{padding-bottom:14px}
+#store{background:#184f85}
+footer{flex-wrap:wrap}
+@media(max-width:760px){
+ .intro{padding-top:22px}
+ h1{font-size:28px;text-wrap:balance}
+ h2{font-size:21px}
+ .sample{grid-template-columns:minmax(0,1fr);gap:20px}
+ figure{margin:auto;width:68%}
+ .flow{padding:23px 0}
+ .checks{gap:12px 22px}
+ label{width:100%}
+ .cta{width:100%}
+}
