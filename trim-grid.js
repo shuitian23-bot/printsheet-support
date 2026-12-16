@@ -82,3 +82,29 @@
   refresh();
   el('tool').hidden = false;
 })();
+
+// 只估计双联试样的用纸，不读取或更改上方自定义网格。
+(() => {
+  const count = document.querySelector('#pair-count');
+  if (!count) return;
+  const estimate = document.querySelector('#pair-estimate');
+  const zh = document.documentElement.lang === 'zh-Hans';
+  function update() {
+    const raw = count.value.trim().normalize('NFKC');
+    if (!/^[0-9]{1,4}$/.test(raw) || Number(raw) < 1) {
+      count.setAttribute('aria-invalid', 'true');
+      estimate.textContent = zh ? '请输入 1 至 9999 的整数。' : 'Enter a whole number from 1 to 9999.';
+      return;
+    }
+    count.removeAttribute('aria-invalid');
+    const pages = Math.ceil(Number(raw) / 2);
+    const spare = Number(raw) % 2;
+    estimate.textContent = zh
+      ? '双联需 ' + pages + ' 张纸' + (spare ? '，末页空 1 格' : '，无空格')
+      : pages + (pages === 1 ? ' sheet' : ' sheets') + ' at 2 per sheet' + (spare ? ' · 1 empty slot' : ' · no empty slots');
+  }
+  count.addEventListener('input', update);
+  window.addEventListener('pageshow', update);
+  update();
+  count.closest('.pair-batch').hidden = false;
+})();

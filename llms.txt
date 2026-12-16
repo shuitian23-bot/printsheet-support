@@ -2,7 +2,10 @@
 
 > iPhone / iPad 照片排版与 PDF 工具。英文尺寸偏差诊断与中文首次试印检查单，不是打印精度认证。
 
-更新：2026-12-16。不提供自动打印、自动校准、补偿计算或证件照合规认证。
+更新：2026-12-17。不提供自动打印、自动校准、补偿计算或证件照合规认证。
+
+- [How do I print two 5×7 photos on one sheet?](https://shuitian23-bot.github.io/printsheet-support/reprint-photos.html?utm_source=printsheet_llms57_en&utm_medium=owned&utm_campaign=two57_en_261217#two-5x7): Keep A4 or US Letter upright. Turn both 5×7 frames sideways, one above the other. Each is 177.8 mm wide and 127 mm high. With a 3 mm gap the pair needs 177.8 × 257 mm of printable space.
+- [两张 5×7 英寸照片怎么印在一张纸上？](https://shuitian23-bot.github.io/printsheet-support/reprint-photos-zh.html?utm_source=printsheet_llms57_zh&utm_medium=owned&utm_campaign=two57_zh_261217#two-5x7): A4 或 US Letter 竖放，两个 5×7 英寸相框都横过来，上下各放一个。每框宽 177.8 mm、高 127 mm。两框间隔 3 mm，合计需要 177.8 × 257 mm 的可打印区域。
 
 - [L判写真をA4に4枚印刷する方法（日本語）](https://shuitian23-bot.github.io/printsheet-support/l-print-a4-ja.html?utm_source=printsheet_l_llms_ja&utm_medium=owned&utm_campaign=l_a4_ja_261216)：89 × 127 mm の枠を2列2段に配置した無料のテストPDF。横100 mmと縦127 mmの実測で印刷倍率を確認。アプリの表示は英語・中国語。
 
